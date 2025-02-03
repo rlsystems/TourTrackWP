@@ -1,0 +1,45 @@
+.block {
+    @include flexBlock;
+
+    &__content {
+        @include flexPadding;
+        max-width: $content-max;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    &__grid-content {
+        @include flexPadding;
+        max-width: $content-max;
+        display: grid;
+    }
+}
+
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    width: 100%;
+
+    @media only screen and (max-width: $bp-small) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  
+.grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+    width: 100%;
+  }

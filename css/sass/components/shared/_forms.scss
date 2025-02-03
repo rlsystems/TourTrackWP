@@ -1,0 +1,65 @@
+.form-general {
+    font-family: $font-primary;
+    font-size: 16px;
+    background-color: transparent !important;
+
+
+    & input,
+    textarea {
+        letter-spacing: 0.1rem !important;
+        font-family: $font-primary !important;
+        min-height: 6rem;
+        border-radius: 1rem !important;
+        border-color: rgba($color-text, 0.2) !important;
+        background-color: $color-dark-light !important;
+        color: $color-white !important;
+        padding-left: 2rem !important;
+
+        &:focus {
+            border-color: rgba($color-primary, 0.9) !important;
+        }
+        &::placeholder {
+            /* Chrome, Firefox, Opera, Safari 10.1+ */
+            color: $color-grey-light !important;
+            opacity: 1; /* Firefox */
+        }
+    }
+
+    & textarea {
+        padding-top: 1.5rem !important;
+    }
+
+    & .wpforms-submit-spinner {
+        position: absolute !important;
+        //display: block !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        bottom: -4rem !important;
+    }
+
+    & button {
+        margin-top: 1.6rem !important;
+        background-color: $color-primary !important;
+        font-family: $font-primary !important;
+        color: $color-white !important;
+        border: none !important;
+        border-radius: 0.5rem !important;
+        font-size: 1.6rem !important;
+        font-weight: 600 !important;
+        width: 100% !important;
+        letter-spacing: 0.1rem !important;
+        padding: 2.5rem 4rem !important;
+        cursor: pointer;
+        transition: all 0.2s !important;
+        white-space: nowrap;
+        text-decoration: none;
+        &:hover {
+            background-color: $color-primary-light !important;
+        }
+    }
+
+    & .wpforms-error {
+        color: $color-error !important;
+        margin-top: 0.5rem !important;
+    }
+}

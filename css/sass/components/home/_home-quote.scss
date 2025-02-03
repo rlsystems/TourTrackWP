@@ -1,0 +1,24 @@
+.home-quote {
+    
+    //background-color: $color-primary-light;
+    @include flexBlock;
+    min-height: 10rem;
+
+
+    &__content {
+        max-width: $content-max-small;
+        margin: 12rem 0;
+
+    
+        &__text p {
+
+          
+            font-weight: 600;
+            font-size: 3.6rem;
+            line-height: 5rem;
+            color: $color-dark;
+        }
+    } 
+
+  
+}

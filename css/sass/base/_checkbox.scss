@@ -1,0 +1,110 @@
+// Variables
+$checkbox-size: 2.5rem;
+$checkbox-border: rgba($color-text, 0.5);
+
+$checkbox-selected: $color-primary; // Primary colour
+
+.checkbox{
+  position: absolute;
+  opacity: 0;
+  width: max-content !important;
+  // Text
+  & + label{
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    line-height: $checkbox-size;
+    padding-left: 3.5rem;
+    font-size: $checkbox-size - 6;
+    font-family: $font-primary;
+    color: $color-text;
+    font-weight: 500;
+    
+    // Checkbox
+    &:before{
+      position: absolute;
+      display: block;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      content: ""; 
+      background: transparent;
+      width: $checkbox-size;
+      height: $checkbox-size;
+      
+      box-shadow: inset 0 0 0 2px $checkbox-border;
+      border-radius: 4px;
+    }
+    
+    // Tick
+    &:after{
+      position: absolute;
+      display: block;
+ 
+      top: calc(50% - 6px);
+      //transform: translateY(calc(50% - 9px));
+      left: 10px;
+      content: "";
+      width: 5px;
+      height: 10px;
+      border-right: 2px solid transparent; 
+      border-bottom: 2px solid transparent;
+      transform: rotate(45deg);
+      
+    }
+  }
+  
+  // Hover
+  & + label:hover{
+
+    color: $color-white;
+    &:before{   
+      box-shadow: inset 0 0 0 2px $color-primary;    
+    }  
+  }
+
+  // Focus
+  & + label:focus{
+    outline: none;
+  }
+  
+  // Checked
+  &:checked{
+    & + label{
+      &:before{
+        background: $checkbox-selected;
+        box-shadow: none;
+      }
+      &:after{
+        border-color: white;
+      }
+    }
+  }
+  
+  // Disabled
+  &:disabled{
+    & + label{
+      &:before{
+        background: #f2f2f2; // Disabled colour
+        box-shadow: none;
+      }
+      &:after{
+        border-color: transparent;
+      }
+    }
+  }
+  
+  // Disabled Checked
+  &:checked:disabled{
+    & + label{
+      &:before{
+        background: #f2f2f2;
+        box-shadow: none;
+      }
+      &:after{
+        border-color: #cecece;
+      }
+    }
+  }
+}
+

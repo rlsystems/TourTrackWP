@@ -1,0 +1,151 @@
+.feature-rows {
+    @include flexBlock;
+
+    &__content {
+        @include flexPadding;
+        max-width: $content-max;
+
+        &__rows {
+            @include dividerTop;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            @media only screen and (max-width: $bp-large) {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                align-items: start;
+                gap: 4rem;
+            }
+
+            @media only screen and (max-width: $bp-medium) {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 0rem;
+            }
+
+            & .row-feature:nth-child(odd) {
+                grid-template-columns: min-content 1fr;
+                & .row-feature__image-area {
+                    order: -1;
+                }
+            }
+        }
+    }
+}
+
+.row-feature {
+    margin-bottom: 12rem;
+    max-width: 110rem;
+    display: grid;
+    grid-template-columns: 1fr min-content;
+    gap: 10rem;
+    width: 100%;
+
+    &.single {
+        grid-template-columns: 1fr min-content !important;
+        & .row-feature__content {
+            order: -2;
+        }
+        max-width: $content-max;
+        margin-bottom: 0rem;
+
+        @media only screen and (max-width: $bp-large) {
+            grid-template-columns: 1fr !important;
+        }
+    }
+
+    @media only screen and (max-width: $bp-large) {
+        grid-template-columns: 1fr !important;
+        gap: 6rem;
+        margin-bottom: 0rem;
+    }
+
+    @media only screen and (max-width: $bp-medium) {
+        gap: 2rem;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        @media only screen and (max-width: $bp-large) {
+            order: 2 !important;
+        }
+
+        &__icon-area {
+            margin-bottom: 0.5rem;
+            & svg {
+                width: 3rem;
+                height: 3rem;
+            }
+        }
+
+        &__title {
+            margin-bottom: 1.5rem;
+        }
+
+        &__text {
+            margin-bottom: 2rem;
+        }
+
+        &__points {
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 4rem;
+            &__point {
+                display: grid;
+                grid-template-columns: min-content 1fr;
+                gap: 1.5rem;
+            }
+        }
+
+        &__cta {
+            display: flex;
+            align-items: center;
+
+    
+        }
+    }
+
+    &__image-area {
+        display: flex;
+        align-items: center; 
+        justify-content: flex-end;
+
+        @media only screen and (max-width: $bp-large) {
+            justify-content: flex-start !important;
+        }
+        @media only screen and (max-width: $bp-medium) {
+            display: none;
+        }
+
+        & img {
+            border-radius: 1rem;
+            object-fit: cover;
+            max-width: 50rem;
+
+            @media only screen and (max-width: $bp-large) {
+                max-width: 30rem;
+            }
+
+        }
+    }
+}
+
+.check-circle {
+    background-image: $gradient-primary;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.2rem;
+    width: 2.2rem;
+    & svg {
+        fill: $color-white;
+        color: $color-white;
+        height: 1.2rem;
+        width: 1.2rem;
+    }
+}

@@ -1,0 +1,27 @@
+.header-section {
+    @include flexBlock;
+    position: relative;
+
+    &__content {
+
+        @include flexPadding;
+
+        max-width: $content-max-small; 
+        text-align: center;
+        padding-top: 18rem; 
+        padding-bottom:  6rem;
+
+        @media only screen and (max-width: $bp-medium) {
+            padding-top: 12rem;
+        }
+
+        &__title {   
+            color: $color-white;           
+        }
+
+        &__subtitle {
+            margin-top: 3rem;
+            margin-bottom: 3rem;           
+        }
+    }
+}

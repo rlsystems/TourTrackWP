@@ -1,0 +1,62 @@
+.pricing-questions {
+    @include flexBlock;
+    padding-top: 18rem;
+    padding-bottom: 12rem;
+
+    @media only screen and (max-width: $bp-small) {
+        padding-top: 9rem;
+        padding-bottom: 6rem;
+    }
+
+    &__content {
+        width: 100%;
+        max-width: $content-max;
+        @include flexPadding;
+        &__title {
+            margin-bottom: 10rem;
+            text-align: center;
+            color: $color-white;
+            @media only screen and (max-width: $bp-small) {
+                margin-bottom: 4rem;
+            }
+        }
+
+        &__grid {
+            column-count: 2;
+            @media only screen and (max-width: $bp-medium) {
+                column-count: 2;
+            }
+
+            @media only screen and (max-width: $bp-small) {
+                column-count: 1;
+            }
+        }
+    }
+}
+
+//Components -------------
+.question-card {
+    display: inline-block;
+    border: 1px solid rgba($color-text-dark, 0.2);
+    border-radius: 1rem;
+    background-color: rgba($color-primary, 0.05);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+
+    padding: 2.5rem;
+    margin-bottom: 1.5rem;
+
+    width: 100%;
+    &__question {
+        font-size: 1.6rem;
+        line-height: 2.2rem;
+        font-weight: 700;
+        color: $color-white;
+        padding-bottom: 1rem;
+    }
+
+    &__answer {
+        font-size: 1.4rem;
+        line-height: 1.8rem;
+    }
+}

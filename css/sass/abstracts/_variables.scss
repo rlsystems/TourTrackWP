@@ -1,0 +1,101 @@
+//Page variables
+
+$content-max: 144rem;
+$content-max-small: 100rem;
+
+
+
+// COLOR VARIABLES 
+
+$color-primary: #0095ff;
+$color-primary-light: #44b1ff;
+$color-primary-light-gradient: #5ed9ff;
+
+
+$color-grey: #cacaca;
+$color-grey-light: #f5f5f5;
+$color-grey-dark: #747474;
+
+
+//Dark 
+$color-dark: #0e1012;
+$color-dark-light: #181d22;
+
+$color-text-light: #b5c3d1;
+$color-text: #a2aeb9;
+$color-text-dark: #788ca0;
+
+//$color-text: #788ca0; //original
+$color-white: #fff; 
+//Light
+
+$color-option-bg: #34383f;
+
+$color-secondary: #2CC6BE;
+$color-tertiary: #2CC6BE;
+
+$color-black: #1e1e1e; 
+$color-dark-blue: #0e0e12;
+$color-footer: #1d2225;
+
+$color-gold: #f8fc00;
+$color-success: #00fc60;
+$color-error: #fc0000;
+
+//Gradients
+$gradient-primary: linear-gradient(90deg, rgba(0,241,130,1) 0%, rgba(0,180,255,1) 31%, rgba(126,0,255,1) 82%);
+$gradient-primary-transparent: linear-gradient(45deg, rgba($color-primary, .2), rgba(#44eebb, .2));
+
+$gradient-secondary: linear-gradient(45deg, $color-primary, $color-primary-light-gradient);
+
+$gradient-red: linear-gradient(45deg, $color-error, #ffdd00);
+
+
+//border
+$inner-border-dark: inset 0px 0px 0px 2px $color-primary;
+$inner-border-light: inset 0px 0px 0px 1px $color-grey;
+
+@mixin font($font-family, $font-file, $weight) {
+  @font-face {
+    font-family: $font-family;
+    src: url($font-file + ".ttf");
+    font-weight: $weight;
+    font-style: normal; 
+    font-display: swap;
+  }
+}
+
+@include font("Metropolis", "../fonts/Metropolis/Metropolis-ExtraLight", 300);
+@include font("Metropolis", "../fonts/Metropolis/Metropolis-Regular", 400);
+@include font("Metropolis", "../fonts/Metropolis/Metropolis-Medium", 500);
+@include font("Metropolis", "../fonts/Metropolis/Metropolis-SemiBold", 600);
+@include font("Metropolis", "../fonts/Metropolis/Metropolis-Bold", 700);
+@include font("Metropolis", "../fonts/Metropolis/Metropolis-Black", 800);
+
+@import url(http://fonts.googleapis.com/css?family=Roboto+Slab|Open+Sans:400italic,700italic,400,700);
+
+
+// FONT VARIABLES
+$font-primary: "Metropolis", sans-serif;
+$font-secondary: 'Roboto Slab', serif;   
+
+
+//shadows
+$shadow-dark: 0 2rem 6rem rgba(0, 0, 0, 0.4);
+$shadow-medium: 0 2rem 6rem rgba(0, 0, 0, 0.2);
+
+$shadow-light: 0 2rem 5rem rgba(0, 0, 0, 0.13);
+
+
+
+
+//RESPONSIVE BREAKPOINTS (use em unit)
+$bp-xxlarge: 90em; // 1440px
+$bp-xlarge: 75em; // 1200px 
+$bp-large: 62.5em; // 1000px
+$bp-medium: 50em; // 800px
+$bp-small: 37.5em; // 600px
+$bp-xsmall: 25em; // 400px
+$bp-xxsmall: 22em; // 352px -- iphone 5/SE
+
+

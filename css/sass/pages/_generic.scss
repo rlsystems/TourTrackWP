@@ -1,0 +1,55 @@
+//Main ------------------
+.page-generic { 
+} 
+
+
+.generic-hero {
+    @include flexBlock;
+
+    position: relative;
+    &__content {
+        width: 100%;
+        max-width: $content-max-small;
+        text-align: center;
+        padding-top: 20rem;
+        padding-bottom:  6rem;
+        &__title {
+           
+            color: $color-white;
+           
+           
+        }
+    }
+ 
+}
+
+.generic-main {
+    @include flexBlock;
+    background-color: $color-dark-light;
+    border-top: 1px solid rgba($color-grey-dark, .1) ;
+    &__content {
+        padding-top: 2rem;
+        padding-bottom:  12rem;
+        max-width: $content-max-small;
+
+        & h3, h4 {
+            margin: 5rem 0;
+        }
+
+
+        & p:not(:last-child) {
+            margin-bottom: 2rem;
+
+        }
+
+        & ul {
+            font-size: 1.6rem;
+            line-height: 2.5rem;
+            padding-left: 6rem;
+
+            & li {
+                padding-bottom: 2rem;
+            }
+        }
+    }
+}

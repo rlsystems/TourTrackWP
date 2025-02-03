@@ -1,0 +1,91 @@
+.home-hero {
+  @include flexBlock;
+  position: relative;
+
+  &__content {
+    @include flexPadding;
+    max-width: $content-max;
+    display: grid;
+    grid-template-columns: calc(50% - 3rem) 50%;
+    padding-top: 20rem;
+    gap: 3rem;
+    @media only screen and (max-width: $bp-medium) {
+      grid-template-columns: 100%;
+      padding-top: 12rem;
+    }
+
+    &__wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      justify-content: center;
+      &__cta {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+
+        @media only screen and (max-width: $bp-large) {
+          justify-content: center;
+        }
+      }
+    }
+
+    &__app {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+
+      &__slider {
+        width: 100%;
+        max-width: 110rem;
+        box-shadow: 0 0rem 15rem rgba($color-primary, 0.2);
+        background: rgba(0, 149, 255, 0.09);
+        border-radius: 1rem;
+      }
+    }
+  }
+}
+
+.home-ksps {
+  @include flexBlock;
+  &__content {
+    @include flexPadding;
+    max-width: $content-max;
+
+    &__items {
+      @include dividerTop;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2rem;
+    }
+  }
+}
+
+.ksp-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  &__icon {
+    margin-bottom: 2rem;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 0.5rem;
+    background-color: rgba($color-primary, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    & svg {
+      & g,
+      polyline {
+        color: $color-primary !important;
+      }
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+  }
+
+  &__title {
+    margin-bottom: 1.5rem;
+  }
+}

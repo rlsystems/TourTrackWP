@@ -1,0 +1,124 @@
+.changelog { 
+    @include flexBlock;
+    position: relative;
+
+    flex-direction: column;
+    align-items: center;
+
+    &__content {
+        @include flexPadding;
+        width: 100%;
+        max-width: $content-max; 
+        padding-bottom: 12rem;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4rem;
+        justify-items: center; 
+        @media only screen and (max-width: $bp-small) {
+            gap: 2rem;
+            padding-bottom:  10rem;
+        } 
+    }
+
+}
+
+.changelog-section {
+    max-width: 80rem;
+    width: 100%;
+
+    &__header {
+        padding-bottom: 1rem;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid rgba($color-text-dark, .2);
+
+        &__date{
+            font-size: 1.3rem;
+            margin-bottom: .5rem;
+        }
+
+        &__title-group {
+            display: grid;
+            grid-template-columns: max-content max-content;
+            gap: 1.5rem;
+            &__title {
+                &__text {
+                    font-size: 2.8rem;
+                    font-weight: 700;
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: .5rem;
+                }
+
+                &__notes {
+                    font-size: 1.3rem;
+                }
+            }
+
+            &__badge-area {
+                & span {
+                    margin-left: 2rem;
+                    padding: 1rem 2.5rem;
+                    font-size: 1.6rem;
+                    font-weight: 700;
+                    background-color: rgba($color-success, .2);
+                    border-radius: 1rem;
+                    color: $color-success;
+                }
+            }
+        }
+    }
+
+
+    &__list {
+        list-style: none;
+
+        &__item {
+            display: grid;
+            grid-template-columns: 6.5rem 1fr;
+            column-gap: 2rem;
+            padding-bottom: 1rem;
+
+            &__badge-area {
+                display: flex;
+                justify-content: flex-end;
+                & .change-item {
+                    width: max-content;
+                    height: max-content;
+                    height: 3rem;
+                    padding: 0 1rem;
+                    border-radius: 1rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 1.2rem;
+                    font-weight: 700;
+                    text-transform: capitalize;
+
+
+                    &.net {
+                        background-color: rgba(149, 84, 255, .2);
+                        color: rgb(149, 84, 255);
+                    }
+                    &.react {
+                        background-color: rgba(0, 153, 255, 0.2);
+                        color: rgba(0, 153, 255, 1);
+                    }
+                    &.vue {
+                        background-color: rgba(0, 153, 255, 0.2);
+                        color: rgba(0, 153, 255, 1);
+                    }
+                    &.razor {
+                        background-color: rgba(0, 153, 255, 0.2);
+                        color: rgba(0, 153, 255, 1);
+                    }      
+                    &.general {
+                        background-color: rgba(145, 145, 145, 0.2);
+                        color: rgb(145, 145, 145);
+                    }
+
+                }
+            }
+        }
+    }
+    
+}

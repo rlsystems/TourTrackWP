@@ -1,0 +1,53 @@
+//Main ------------------
+.page-video {
+}
+
+.video-hero {
+    @include flexBlock;
+
+    position: relative;
+    &__content {
+        width: 100%;
+        max-width: $content-max;
+        text-align: center;
+        padding-top: 20rem;
+        padding-bottom: 6rem;
+    
+        &__title {
+            color: $color-white;
+            font-size: 4rem;
+        }
+
+        &__subtitle {
+            font-size: 2rem;
+            margin-bottom: 6rem;
+        }
+
+        &__video {
+            position: relative;
+            padding-bottom: 56.25%;
+            padding-top: 30px;
+            height: 0;
+            overflow: hidden;
+            & iframe,
+            object,
+            embed {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        &__cta {
+            margin-top: 10rem;
+            display: flex;
+            justify-content: center;
+
+            & #documentation-button {
+                margin-right: 5rem;
+            }
+        }
+    }
+}

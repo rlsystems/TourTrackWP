@@ -1,0 +1,49 @@
+.page-contact {
+}
+
+.contact-hero {
+    @include flexBlock;
+    position: relative;
+
+    &__content {
+
+        @include flexPadding;
+        width: 100%;
+        max-width: $content-max-small;
+        text-align: center;
+        padding-top: 20rem;
+        padding-bottom: 6rem;
+
+        @media only screen and (max-width: $bp-medium) {
+            padding-top: 16rem;
+            padding-bottom: 4rem;
+
+        }
+
+        &__title {
+            margin-bottom: 2rem
+        }
+
+        &__subtitle {
+
+        }
+    }
+}
+
+.contact-form {
+    @include flexBlock;
+    margin-bottom: 12rem;
+    min-height: 40rem;
+    &__content {
+        @include flexPadding;
+
+        width: 100%;
+        max-width: $content-max-small;
+
+        &__fine-print {
+            text-align: center;
+            margin-top: 6rem;
+            opacity: 0.5;
+        }
+    }
+}

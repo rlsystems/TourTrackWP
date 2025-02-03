@@ -1,0 +1,168 @@
+.home-essentials {
+  @include flexBlock;
+  &__content {
+    @include flexPadding;
+    max-width: $content-max;
+
+    &__top {
+      @include dividerTop;
+
+      z-index: 2;
+      width: 100%;
+      margin-bottom: 8rem;
+      @media only screen and (max-width: $bp-medium) {
+        margin-bottom: 4rem;
+      }
+
+      &__title {
+        max-width: 90rem;
+        margin-bottom: 1rem;
+      }
+
+      &__subtitle {
+        max-width: 90rem;
+      }
+    }
+
+    &__main {
+      width: 100%;
+      &__nav-area {
+        margin-bottom: 3rem;
+        width: 100%;
+        @media only screen and (max-width: $bp-medium) {
+          margin-bottom: 1.5rem;
+        }
+        &__slider {
+          & .swiper-slide-thumb-active {
+            background-color: $color-white;
+            color: $color-black;
+            &:hover {
+              color: $color-black;
+            }
+          }
+        }
+      }
+
+      &__slider-area {
+        &__slider {
+        }
+      }
+    }
+  }
+}
+
+.essentials-nav-item {
+  padding: 2rem 3.5rem;
+  border-radius: 1rem;
+  font-size: 3rem;
+  font-weight: 600;
+  width: max-content;
+  cursor: pointer;
+  display: flex;
+  gap: 2rem;
+  transition: all 0.2s;
+  color: $color-text-dark;
+  border: 1px solid transparent;
+  & svg {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+
+  @media only screen and (max-width: $bp-medium) {
+    border-color: rgba($color-text, 0.3);
+    background-color: rgba($color-text-dark, 0.1);
+    font-family: $font-primary;
+    padding: 1.5rem 2.5rem;
+    font-size: 2rem;
+    justify-items: center;
+    &:hover {
+      border-color: rgba($color-white, 0.7);
+      color: rgba($color-white, 0.9);
+    }
+  }
+}
+
+.essentials-slide {
+  display: grid;
+  grid-template-columns: 1fr max-content;
+  gap: 6rem;
+
+  @media only screen and (max-width: $bp-medium) {
+    grid-template-columns: 100%;
+    gap: 2rem;
+  }
+
+  &__main {
+    margin-top: 3rem;
+    margin-left: 3.5rem;
+    max-width: 45rem;
+    @media only screen and (max-width: $bp-medium) {
+      max-width: 100%;
+      margin-left: 0rem;
+    }
+
+    &__title {
+      margin-bottom: 2rem;
+    }
+
+    &__text {
+      margin-bottom: 3.5rem;
+    }
+
+    &__points {
+    }
+  }
+
+  &__image-area {
+    display: flex;
+    justify-content: flex-end;
+
+    @media only screen and (max-width: $bp-medium) {
+      display: none;
+    }
+
+    &__backdrop {
+      height: 50rem;
+      width: 45rem;
+      background-image: $gradient-primary;
+      border-radius: 1rem;
+      position: relative;
+      overflow: visible;
+      margin: 5rem;
+
+      &__image {
+        position: absolute;
+        border-radius: 1rem;
+        box-shadow: $shadow-dark;
+        transform-origin: 0 0;
+        @media only screen and (max-width: $bp-large) {
+          transform: scale(0.75);
+        }
+      }
+    }
+  }
+}
+
+.dash-list {
+  list-style: none;
+  & li {
+    display: grid;
+    grid-template-columns: min-content 1fr min-content;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 2rem;
+    position: relative;
+  }
+}
+
+.new-badge {
+  font-size: 1rem;
+  line-height: 1rem;
+  margin-left: 1rem;
+  background-color: $color-gold;
+  opacity: .8;
+  border-radius: .5rem;
+  padding: .3rem .6rem;
+  font-weight: 700;
+  color: black;
+}

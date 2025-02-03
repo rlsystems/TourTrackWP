@@ -1,0 +1,187 @@
+// h1,
+// h2 {
+//     font-size: 4rem;
+//     line-height: 5rem;
+//     font-weight: 700;
+//     @media only screen and (max-width: $bp-small) {
+//         font-size: 3rem;
+//         line-height: 4rem;
+//     }
+// }
+
+// h3 {
+//     font-size: 2rem;
+//     font-weight: 500;
+//     line-height: 2.8rem;
+// }
+
+p {
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+    &:not(:last-child) {
+        margin-bottom: 3rem;
+    }
+}
+
+.info-note {
+    border: 1px solid rgba($color-primary, 0.2);
+    border-radius: 1rem;
+    background-color: rgba($color-primary, 0.05);
+    padding: 2rem;
+    font-size: 1.3rem;
+}
+
+.github-note {
+    border: 1px solid rgba($color-secondary, 1);
+    color: $color-white;
+    font-weight: 700;
+    border-radius: 1rem;
+    background-color: rgba($color-secondary, 0.4);
+    padding: 2rem;
+    font-size: 1.8rem;
+
+    & a {
+        color: $color-gold !important;
+    }
+}
+
+.gradient-text {
+    background-color: $color-primary;
+    background-image: $gradient-primary;
+    background-size: 100%;
+    background-repeat: repeat;
+
+    /* Use the text as a mask for the background. */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-background-clip: text;
+    -moz-text-fill-color: transparent;
+
+    &--red {
+        background-color: #ff7300;
+        background-image: $gradient-red;
+    }
+}
+
+
+
+.bold-text {
+    font-weight: 600;
+}
+
+.line-dash {
+    width: 16px;
+    height: 3px;
+    min-width: 16px;
+    background-color: #fff;
+    border-radius: 2px;
+    margin-right: 16px;
+    display: inline-block;
+    align-items: center;
+}
+
+.title-hero {
+    font-size: 6rem;
+    line-height: 6.5rem;
+    font-weight: 700;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 4rem;
+        line-height: 4.6rem;
+    }
+
+}
+
+.title-primary {
+    font-size: 5rem;
+    line-height: 6rem;
+    font-weight: 700;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 4rem;
+        line-height: 4.6rem;
+    }
+
+}
+
+.title-secondary {
+    color: $color-white;
+    font-size: 4rem;
+    line-height: 5rem;
+    font-weight: 700;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 2.4rem;
+        line-height: 3rem;
+    }
+}
+
+.title-tertiary {
+    color: $color-white;
+    font-size: 3rem;
+    line-height: 4rem;
+    font-weight: 700;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 1.8rem;
+        line-height: 2.4rem;
+    }
+}
+
+.title-quaternary {
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    font-weight: 700;
+    color: $color-white;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 1.6rem;
+        line-height: 2.2rem;
+    }
+}
+
+.subtext-primary {
+    color: $color-white;
+    font-size: 2.6rem;
+    line-height: 3.4rem;
+    font-weight: 500;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 2rem;
+        line-height: 2.6rem;
+    }
+}
+.subtext-secondary {
+    color: $color-text;
+    font-size: 2.6rem;
+    line-height: 3.4rem;
+    font-weight: 500;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 1.6rem;
+        line-height: 2.2rem;
+    }
+
+}
+.subtext-tertiary {
+    color: $color-white;
+    font-size: 2rem;
+    line-height: 2.8rem;
+    font-weight: 400;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 1.6rem;
+        line-height: 2.2rem;
+    }
+}
+
+.subtext-quaternary {
+    font-size: 2rem;
+    line-height: 2.8rem;
+    font-weight: 400;
+
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 1.6rem;
+        line-height: 2.2rem;
+    }
+}

@@ -1,0 +1,68 @@
+.home-usecase {
+    @include flexBlock;
+
+    &__content {
+        @include flexPadding;
+        max-width: $content-max;
+        margin-top: 12rem;
+        margin-bottom: 12rem;
+
+        display: flex;
+        justify-content: center;
+        
+        gap: 8rem;
+
+    }
+}
+
+
+.outline-box {
+    max-width: 90rem;
+    border-radius: 1rem;
+    border: 1px solid rgba($color-text-dark, .2);
+    padding: 4.5rem 6rem;
+    position: relative;
+    &__text {
+    }
+
+    &__title {
+        margin-bottom: 2rem;
+    }
+    &__footer {
+        padding-top: 3rem;
+    }
+}
+
+
+//Components
+.avatar {
+    color: $color-text;
+    align-self: flex-start;
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    align-items: center;
+    column-gap: 1.5rem;
+
+    &__image {
+        height: 6rem;
+        width: 6rem;
+        border-radius: 50%;
+        @media only screen and (max-width: $bp-medium) {
+            height: 4rem;
+            width: 4rem;
+        }
+    }
+
+    &__title-group {
+        text-align: start;
+        &__title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 1.5rem;
+        }
+
+        &__position {
+            font-size: 1.2rem;
+        }
+    }
+}

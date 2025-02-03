@@ -1,0 +1,205 @@
+
+.blog-main {
+    @include flexBlock;
+    &__content {
+        @include flexPadding;
+
+        padding-top: 0rem;
+        width: 100%;
+        max-width: $content-max;
+        position: relative;
+
+
+        &__title {
+            margin-bottom: 3rem;
+        }
+
+        &__featured {
+            margin-bottom: 3cqh;
+        }
+
+        &__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 8rem;
+            @media only screen and (max-width: $bp-large) {
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+            @media only screen and (max-width: $bp-small) {
+                display: flex;
+                gap: 3rem;
+                flex-direction: column;
+            }
+        }
+
+        &__notice {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 4rem;
+            border-radius: 1rem;
+            border: 2px solid $color-text;
+            margin-bottom: 12rem;
+
+            @media only screen and (max-width: $bp-large) {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            &__text {
+                color: $color-white;
+                display: flex;
+                flex-direction: column;
+                margin-right: 4rem;
+                @media only screen and (max-width: $bp-large) {
+                   margin-bottom: 2rem;
+                   margin-right: 0rem;
+                }
+
+                &__title {
+                    font-size: 3rem;
+                    line-height: 3.6rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                }
+
+                &__sub {
+                    font-size: 1.6rem;
+                    line-height: 2.2rem;
+                    font-weight: 500;
+                }
+            }
+            
+        }
+    }
+}
+
+.guide-double {
+    
+    grid-column: span 2;
+
+    & img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 1rem;
+        overflow: hidden;
+        border: 1px solid transparent;
+
+        &:hover {
+            border: 1px solid $color-text-dark;
+        }
+    }
+
+}
+
+.blog-item {
+    display: grid;
+    grid-template-rows: max-content 1fr;
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid $color-option-bg;
+
+    &:hover {
+        border: 1px solid $color-text-dark;
+    }
+
+    &__image-area {
+         & img {
+            object-fit: cover;
+            height: auto;
+            width: 100%;
+        }
+    }
+
+    &__text-area {
+        padding: .5rem 1.5rem;
+        &__title {
+            font-size: 2rem;
+            line-height: 3rem;
+            font-weight: 700;
+            margin-bottom: .5rem;
+            letter-spacing: 0;
+            color: #fff;
+            display: flex;
+            align-items: center;
+        }
+        &__snippet {
+            margin-bottom: 1.5rem;
+            line-height: 2.2rem;
+            color: $color-text;
+        }
+    
+    }
+
+
+}
+
+
+
+.blog-item-featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+
+    @media only screen and (max-width: $bp-large) {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+
+    }
+
+    &__image-area {
+      
+         & img {
+            object-fit: cover;
+            height: auto;
+            width: 100%;
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid transparent;
+
+            &:hover {
+                border: 1px solid $color-text-dark;
+            }
+        }
+    }
+
+    &__text-area {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        &__title {
+            font-size: 3.2rem;
+            line-height: 4rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0;
+            color: #fff;
+            display: flex;
+            align-items: center;
+        }
+        &__snippet {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: $color-text;
+        }
+
+        &__cta {
+            display: grid;
+            grid-template-columns: max-content min-content;
+            gap: .5rem;
+            align-items: center;
+            color: #fff;
+            & svg{
+                height: 2rem;
+                width: 2rem;
+            }
+        }
+    
+    }
+
+
+}

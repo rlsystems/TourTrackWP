@@ -1,0 +1,138 @@
+<?php
+
+return array (
+  'version' => '6.2.1',
+  'title' => '',
+  'type' => 'wp-media',
+  'id' => '6504dfd885605',
+  'updated' => 1694818264,
+  'columns' => 
+  array (
+    'title' => 
+    array (
+      'type' => 'title',
+      'label' => 'File',
+      'width' => '',
+      'width_unit' => '%',
+      'export' => 'on',
+      'sort' => 'on',
+      'edit' => 'on',
+      'bulk_edit' => 'on',
+      'search' => 'on',
+      'name' => 'title',
+    ),
+    'author' => 
+    array (
+      'type' => 'author',
+      'label' => 'Author',
+      'width' => '10',
+      'width_unit' => '%',
+      'export' => 'on',
+      'sort' => 'on',
+      'edit' => 'on',
+      'bulk_edit' => 'on',
+      'search' => 'on',
+      'filter' => 'off',
+      'filter_label' => '',
+      'name' => 'author',
+    ),
+    '6504dfba7020c4' => 
+    array (
+      'type' => 'column-alternate_text',
+      'label' => 'Alternative Text',
+      'width' => '',
+      'width_unit' => '%',
+      'export' => 'on',
+      'sort' => 'on',
+      'edit' => 'on',
+      'bulk_edit' => 'on',
+      'search' => 'on',
+      'name' => '6504dfba7020c4',
+    ),
+    '6504dfd18d9168' => 
+    array (
+      'type' => 'column-title_raw',
+      'label' => 'Title Only',
+      'width' => '',
+      'width_unit' => '%',
+      'post_link_to' => 'edit_post',
+      'export' => 'on',
+      'sort' => 'on',
+      'edit' => 'on',
+      'bulk_edit' => 'on',
+      'search' => 'on',
+      'name' => '6504dfd18d9168',
+    ),
+    'parent' => 
+    array (
+      'type' => 'parent',
+      'label' => 'Uploaded to',
+      'width' => '15',
+      'width_unit' => '%',
+      'export' => 'on',
+      'sort' => 'on',
+      'search' => 'on',
+      'filter' => 'off',
+      'filter_label' => '',
+      'name' => 'parent',
+    ),
+    'comments' => 
+    array (
+      'type' => 'comments',
+      'label' => '<span class="vers comment-grey-bubble" title="Comments" aria-hidden="true"></span><span class="screen-reader-text">Comments</span>',
+      'width' => '',
+      'width_unit' => '%',
+      'export' => 'on',
+      'sort' => 'on',
+      'search' => 'on',
+      'filter' => 'off',
+      'filter_label' => '',
+      'name' => 'comments',
+    ),
+    'date' => 
+    array (
+      'type' => 'date',
+      'label' => 'Date',
+      'width' => '10',
+      'width_unit' => '%',
+      'export' => 'on',
+      'sort' => 'on',
+      'edit' => 'on',
+      'bulk_edit' => 'on',
+      'search' => 'on',
+      'filter' => 'off',
+      'filter_label' => '',
+      'filter_format' => '',
+      'name' => 'date',
+    ),
+  ),
+  'settings' => 
+  array (
+    'roles' => 
+    array (
+    ),
+    'users' => 
+    array (
+    ),
+    'sorting' => '0',
+    'sorting_order' => 'asc',
+    'hide_inline_edit' => 'off',
+    'hide_bulk_edit' => 'off',
+    'hide_bulk_delete' => 'off',
+    'hide_smart_filters' => 'off',
+    'hide_segments' => 'off',
+    'hide_export' => 'off',
+    'hide_conditional_formatting' => 'off',
+    'resize_columns' => 'off',
+    'column_order' => 'off',
+    'hide_filters' => 'off',
+    'hide_filter_media_type' => 'off',
+    'hide_filter_post_date' => 'off',
+    'hide_search' => 'off',
+    'hide_bulk_actions' => 'off',
+    'hide_row_actions' => 'off',
+    'horizontal_scrolling' => 'off',
+    'primary_column' => '',
+    'filter_segment' => '',
+  ),
+);
