@@ -1234,7 +1234,8 @@ p {
   .generic-main__content {
     padding-top: 2rem;
     padding-bottom: 12rem;
-    max-width: 100rem; }
+    max-width: 100rem;
+    width: 100%; }
     .generic-main__content h3, .generic-main__content h4 {
       margin: 5rem 0; }
     .generic-main__content p:not(:last-child) {
