@@ -7,7 +7,7 @@ $logo_white = get_field('logo_white', 'options');
 
 ?>
 <div class="demo">
-
+ 
     <div class="demo__content">
         <button class="icon-button demo-close-button-top demo-close-button">
             <svg>
