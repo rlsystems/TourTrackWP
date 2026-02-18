@@ -56,7 +56,9 @@ $logo_white = get_field('logo_white', 'options');
                     <a href="<?php echo $pricing_page_link; ?>">Pricing & FAQ</a>
                 </div>
                 <div class="nav-fixed__content__right__cta">
-
+                    <a class="button button--outline contact-modal-button" href="<?php echo $documentation_link ?>">
+                        Docs
+                    </a>
                     <a class="button button--outline contact-modal-button" href="<?php echo $contact_page_link ?>">
                         Contact
                     </a>
