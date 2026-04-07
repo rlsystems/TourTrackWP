@@ -1,49 +1,47 @@
 .feature-grid {
   @include flexBlock;
 
-  &--frameworks {
-    & .feature-grid__content__grid {
-        padding-top: 1rem;
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        row-gap: 2rem;
-        column-gap: 2rem;
-    }
-  }
-
   &__content {
     @include flexPadding;
     max-width: $content-max;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8rem;
 
     &__top {
-      @include dividerTop;
+      margin-top: 8rem;
 
-      z-index: 2;
-      width: 100%;
+      &--divider {
+        margin-top: 0rem;
 
-      &__title {
-        max-width: 90rem;
-        margin-bottom: 1rem;
+        @include dividerTop;
       }
-
-      &__subtitle {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      &__title-group {
         max-width: 90rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
       }
     }
 
-    &__grid {
-      padding-top: 8rem;
+    &__main {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      row-gap: 4rem;
-      column-gap: 6rem;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 2rem;
+      width: 100%;
+
+      &--pricing-grid {
+        grid-template-columns: 1fr 1fr;
+        max-width: 90rem;
+      }
 
       @media only screen and (max-width: $bp-large) {
         grid-template-columns: 1fr 1fr;
-      }
-
-      @media only screen and (max-width: $bp-medium) {
-        padding-top: 4rem;
       }
 
       @media only screen and (max-width: $bp-small) {
@@ -52,34 +50,3 @@
     }
   }
 }
-
-.grid-feature {
-  &__icon-area {
-    margin-bottom: 2rem;
-    height: 5rem;
-    width: 5rem;
-    border-radius: 0.5rem;
-    background-color: rgba($color-primary, 0.1);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    & svg {
-      & g,
-      polyline {
-        color: $color-primary;
-        //stroke: $color-primary !important;
-      }
-      width: 2.4rem;
-      height: 2.4rem;
-    }
-  }
-
-  &__title {
-    margin-bottom: 1.5rem;
-  }
-}
-
-
-
-
-

@@ -1,5 +1,7 @@
 <?php
 $components_title = get_field('components_title'); // components
+$components_subtitle = get_field('components_subtitle');
+
 $components_gallery = get_field('components_gallery');
 
 ?>
@@ -12,24 +14,32 @@ $components_gallery = get_field('components_gallery');
         <!-- Top - Title/Nav -->
         <div class="slider-block__content__top">
             <!-- Title -->
-            <div class="slider-block__content__top__title" style="max-width: 60rem;">
-                <h2 class="title-tertiary" style="margin-bottom: 1rem;">
+            <div class="slider-block__content__top__title-group" style="max-width: 90rem;">
+                <h2 class="title-primary gradient-text">
                     <?php echo $components_title; ?>
                 </h2>
-                <div class="component-filter" style="margin-bottom: .5rem;">
+                <div class="subtext-primary" style="margin-bottom: 3rem;">
+                    <?php echo $components_subtitle; ?>
+                </div>
+                <div class="component-filter">
                     <button class="alternate-button component-filter-button active" group="all">
                         All
                     </button>
                     <button class="alternate-button component-filter-button" group="availability">
                         Availability
                     </button>
+                    <button class="alternate-button component-filter-button" group="reservations">
+                        Reservations
+                    </button>
+                    <button class="alternate-button component-filter-button" group="itineraries">
+                        Itineraries
+                    </button>
                     <button class="alternate-button component-filter-button" group="crm">
                         CRM
                     </button>
-                    <button class="alternate-button component-filter-button" group="inventory">
-                        Inventory
+                    <button class="alternate-button component-filter-button" group="reports">
+                        Reports
                     </button>
-
                 </div>
             </div>
 
@@ -59,12 +69,9 @@ $components_gallery = get_field('components_gallery');
                     foreach ($components_gallery as $image) :
                     ?>
                         <!-- Image -->
-                        <div class="feature-slide component-slide swiper-slide" group="<?php echo $image['caption'] ?>">
-                            <div class="feature-slide__top">
-                                <img src="<?php echo bloginfo('template_url') ?>/img/browser-dots.png">
-                            </div>
-                            <img class="feature-slide__image component-slider-slide slide-light" src="<?php echo $image['url'] ?>" alt="<?php echo $image['alt'] ?>">
-                            <div class="feature-slide__caption">
+                        <div class="glass-frame swiper-slide component-slide" group="<?php echo $image['caption'] ?>">
+                            <img src="<?php echo $image['url'] ?>" alt="<?php echo $image['alt'] ?>">
+                            <div class="component-slide__caption">
                                 <?php echo $image['title'] ?>
                             </div>
                         </div>
@@ -78,20 +85,3 @@ $components_gallery = get_field('components_gallery');
 
     </div>
 </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

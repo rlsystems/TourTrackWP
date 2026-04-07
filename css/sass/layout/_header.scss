@@ -1,300 +1,277 @@
 .header {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
 
-    width: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 
-
 .nav-static {
-    display: flex; //toggle active (js)
-    justify-content: center;
-    align-items: center;
-    height: 7rem;
-    margin: 4rem 0;
+  display: flex; //toggle active (js)
+  justify-content: center;
+  align-items: center;
+  height: 7rem;
+  margin: 4rem 0;
+  width: 100%;
+  z-index: 100;
+
+  @media only screen and (max-width: $bp-large) {
+    margin: 2rem 0;
+    margin-bottom: 0rem;
+  }
+
+  &__content {
+    max-width: $content-max;
     width: 100%;
-    z-index: 100;
+    display: flex;
+    justify-content: space-between;
 
-    @media only screen and (max-width: $bp-large) {
-        margin: 2rem 0;
-        margin-bottom: 0rem;
-    }
+    @include flexPadding;
 
-    &__content {
-        max-width: $content-max;
-        width: 100%;
+    &__section {
+      display: flex;
+      align-items: center;
+      &--links {
+        gap: 4rem;
+        @media only screen and (max-width: $bp-medium) {
+          display: none;
+        }
+      }
+
+      & .brand-logo-link {
+        & img {
+          height: 4rem;
+          width: auto;
+
+          @media only screen and (max-width: $bp-small) {
+            height: 3.5rem;
+          }
+        }
+      }
+
+      & .burger {
+        display: none;
+        @media only screen and (max-width: $bp-medium) {
+          display: flex;
+        }
+      }
+
+      & .request-demo-button {
         display: flex;
-        justify-content: space-between;
-
-        @include flexPadding;
-
-        &__logo {
-            display: flex;
-            align-items: center;
-
-            & img {
-                height: 4rem;
-                width: auto;
-
-                @media only screen and (max-width: $bp-small) {
-                    height: 3.5rem;
-                }
-            }
+        @media only screen and (max-width: $bp-medium) {
+          display: none;
         }
-
-        &__right {
-            display: flex;
-            align-items: center;
-            
-
-            &__links {
-
-                @media only screen and (max-width: $bp-medium) {
-                    display: none;
-                }
-
-                & a {
-                    margin-right: 3rem;
-                }
-            }
-
-            &__cta {
-                display: flex;
-                & a {
-                    margin-right: 2rem;
-                }
-
-                @media only screen and (max-width: $bp-medium) {
-                    display: none;
-                }
-            }
-
-            &__burger {
-                display: none;
-                @media only screen and (max-width: $bp-medium) {
-                    display: flex;
-                }
-            }
-        }
+      }
     }
+  }
 }
 
 .nav-fixed {
-    justify-items: center;
+  justify-items: center;
 
-    width: 100%;
+  width: 100%;
 
-    background-color: rgba($color-dark, 0.8);
-    -webkit-backdrop-filter: blur(22px);
-    backdrop-filter: blur(22px);
+  background-color: rgba($color-dark, 0.8);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+  display: flex;
+  justify-content: center;
+
+  position: fixed;
+  z-index: 100;
+  top: 0;
+
+  transition: all 0.3s ease-out;
+
+  opacity: 0;
+  transition: all 0.5s;
+  transform: translateY(-100%);
+
+  &.active {
     display: flex;
-    justify-content: center;
+    transform: translateY(0);
+    top: 0rem;
+    opacity: 1;
+  }
 
-    position: fixed;
-    z-index: 100;
-    top: 0;
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: $content-max;
+    width: 100%;
+    height: 8rem;
+    @include flexPadding;
 
-    transition: all 0.3s ease-out;
+    &__logo {
+      display: flex;
+      align-items: center;
 
-    opacity: 0;
-    transition: all 0.5s;
-    transform: translateY(-100%);
+      & img {
+        height: 4rem;
+        width: auto;
 
-    &.active {
-        display: flex;
-        transform: translateY(0);
-        top: 0rem;
-        opacity: 1;
+        @media only screen and (max-width: $bp-small) {
+          height: 3.5rem;
+        }
+      }
     }
 
-    &__content {
+    &__right {
+      display: flex;
+      align-items: center;
+
+      &__links {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
-        max-width: $content-max;
-        width: 100%;
-        height: 8rem;
-        @include flexPadding;
-
-        &__logo {
-            display: flex;
-            align-items: center;
-
-            & img {
-                height: 4rem;
-                width: auto;
-
-                @media only screen and (max-width: $bp-small) {
-                    height: 3.5rem;
-                }
-            }
+        @media only screen and (max-width: $bp-medium) {
+          display: none;
         }
 
-        &__right {
-            display: flex;
-            align-items: center;
-
-        
-            &__links {
-               
-                display: flex;
-                @media only screen and (max-width: $bp-medium) {
-                    display: none;
-                }
-
-                & a {
-                    margin-right: 3rem;
-                }
-            }
-
-            &__cta {
-                display: flex;
-                & a {
-                    margin-right: 2rem;
-                }
-
-                @media only screen and (max-width: $bp-medium) {
-                    display: none;
-                }
-            }
-
-            &__burger {
-                display: none;
-                @media only screen and (max-width: $bp-medium) {
-                    display: flex;
-                }
-
-            }
+        & a {
+          margin-right: 3rem;
         }
+      }
+
+      &__cta {
+        display: flex;
+        & a {
+          margin-right: 2rem;
+        }
+
+        @media only screen and (max-width: $bp-medium) {
+          display: none;
+        }
+      }
+
+      &__burger {
+        display: none;
+        @media only screen and (max-width: $bp-medium) {
+          display: flex;
+        }
+      }
     }
+  }
 }
 
 .contact-modal-button {
-    border-color: $color-text;
+  border-color: $color-text;
 }
 
 .mobile-menu {
+  background-color: $color-dark;
+  width: 100%;
+  height: 100vh;
+  z-index: 99;
+  position: fixed;
+  top: 0;
+  left: 0;
 
-    background-color: $color-dark;
+  display: none;
+
+  &.active {
+    display: flex;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    margin: 2rem;
+    margin-top: 14rem;
     width: 100%;
-    height: 100vh;
-    z-index: 99;
-    position: fixed;
-    top: 0;
-    left: 0;
+    height: 100%;
 
-    display: none;
-
-    &.active {
-        display: flex;
+    &__links {
+      display: flex;
+      flex-direction: column;
+      margin-top: 1rem;
+      align-items: center;
+      & a {
+        font-size: 2rem;
+        padding: 1.5rem 2rem;
+        text-align: center;
+      }
     }
 
-    &__content {
-        display: flex;
-        flex-direction: column;
-        margin: 2rem;
-        margin-top: 14rem;
-        width: 100%;
-        height: 100%;
+    &__cta {
+      padding: 2rem;
+      margin-top: 5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
 
+      @media only screen and (max-width: $bp-medium) {
+        margin-top: 2rem;
+      }
 
-        &__links{
-            display: flex;
-            flex-direction: column;
-            margin-top: 1rem;
-            align-items: center;
-            & a {
-                font-size: 2rem;
-                padding: 1.5rem 2rem;
-                text-align: center;
-            }
-        }
+      & a {
+        margin-bottom: 3rem;
+        height: 7rem;
+        width: 30rem;
+      }
 
-        &__cta {
-            padding: 2rem;
-            margin-top: 5rem;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-
-            @media only screen and (max-width: $bp-medium) {
-                margin-top: 2rem;
-            }
-
-            & a {
-                margin-bottom: 3rem;
-                height: 7rem;
-                width: 30rem;
-            }
-
-            & button {
-                height: 7rem;
-                width: 30rem;
-            }
-        }
-
+      & button {
+        height: 7rem;
+        width: 30rem;
+      }
     }
+  }
 }
-
 
 //COMPONENTS
 .burger {
-    display: flex;
-    outline: none;
-    height: 40px;
-    width: 40px;
-    border: 0px;
-    padding: 0px;
-    background: transparent;
-    transition: all 250ms ease-out;
-    cursor: pointer;
-    position: relative;
+  display: flex;
+  outline: none;
+  height: 40px;
+  width: 40px;
+  border: 0px;
+  padding: 0px;
+  background: transparent;
+  transition: all 250ms ease-out;
+  cursor: pointer;
+  position: relative;
 
-    // background-color: rgba($color-white, 0.1);
-    // border-radius: 50%;
+  // background-color: rgba($color-white, 0.1);
+  // border-radius: 50%;
+}
 
+.burger:before,
+.burger:after {
+  content: "";
+  width: 16px;
+  height: 2px;
+  position: absolute;
+  background: $color-white;
+  transition: all 250ms ease-out;
+  will-change: transform;
+}
 
+.burger:before {
+  //transform: translateY(5px);
+  top: 17px;
+  left: 20px;
+  transform: translateX(-50%) translateY(-50%);
+}
 
-  }
-  
-  .burger:before, .burger:after {
-    content: '';
-    width: 16px;
-    height: 2px;
-    position: absolute;
-    background: $color-white;
-    transition: all 250ms ease-out;
-    will-change: transform;
-  }
-  
-  .burger:before {
-    //transform: translateY(5px);
-    top: 17px;
-    left: 20px;
-    transform: translateX(-50%) translateY(-50%);
-  }
-  
-  .burger:after {
-    transform: translateX(-50%) translateY(-50%);
-    top: 23px;
-    left: 20px;
-  }
-  
-  // line transition
-  
-  .active.burger:before {
-    transform: translateX(-50%) translateY(-50%) rotate(45deg);
-    top: 20px;
-  }
-  
-  .active.burger:after {
-    transform: translateX(-50%) translateY(-50%) rotate(-45deg);
-    top: 20px;
-  } 
+.burger:after {
+  transform: translateX(-50%) translateY(-50%);
+  top: 23px;
+  left: 20px;
+}
+
+// line transition
+
+.active.burger:before {
+  transform: translateX(-50%) translateY(-50%) rotate(45deg);
+  top: 20px;
+}
+
+.active.burger:after {
+  transform: translateX(-50%) translateY(-50%) rotate(-45deg);
+  top: 20px;
+}

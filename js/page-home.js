@@ -1,21 +1,4 @@
 jQuery(document).ready(function ($) {
-  // hero -----------------------------------------------------------------------------------------------------
-  new Swiper("#hero-slider", {
-    slidesPerView: 1,
-    watchSlidesProgress: true,
-    autoHeight: true, // enable auto height
-    updateOnImagesReady: true,
-
-    calculateHeight: true,
-    effect: "fade",
-    fadeEffect: {
-      crossFade: true,
-    },
-    autoplay: {
-      delay: 3000,
-    },
-    disableOnInteraction: false,
-  });
 
   // Add click event handler for the "Read More" button
   $('#pricing-button').on('click', function() {
@@ -26,37 +9,7 @@ jQuery(document).ready(function ($) {
   });
 
 
-  // essentials --------------------------------------------------------------------------------------------------------
-  var galleryThumbs = new Swiper("#gallery-thumbs", {
-    spaceBetween: 10,
-    slidesPerView: "auto",
-    watchSlidesProgress: true,
-    slideToClickedSlide: true,
-  });
 
-  new Swiper("#gallery-top", {
-    spaceBetween: 10,
-    thumbs: {
-      swiper: galleryThumbs,
-    },
-    effect: "fade",
-    fadeEffect: {
-      crossFade: true,
-    },
-    on: {
-      slideChange: function () {
-        let activeIndex = this.activeIndex + 1;
-        let nextSlide = document.querySelector(`#gallery-thumbs .swiper-slide:nth-child(${activeIndex + 1})`);
-        let prevSlide = document.querySelector(`#gallery-thumbs .swiper-slide:nth-child(${activeIndex - 1})`);
-
-        if (nextSlide && !nextSlide.classList.contains("swiper-slide-visible")) {
-          this.thumbs.swiper.slideNext();
-        } else if (prevSlide && !prevSlide.classList.contains("swiper-slide-visible")) {
-          this.thumbs.swiper.slidePrev();
-        }
-      },
-    },
-  });
 
   // components -----------------------------------------------------------------------------------------------
   var componentsSwiper = new Swiper("#components-gallery-slider", {

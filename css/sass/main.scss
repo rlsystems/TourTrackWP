@@ -30,7 +30,10 @@
 
 @import "components/home/home-essentials";
 @import "components/home/feature-grid";
-@import "components/home/feature-rows";
+@import "components/home/feature-alternating";
+@import "components/home/feature-bento";
+@import "components/home/home-closer";
+
 @import "components/home/home-frameworks";
 @import "components/home/home-quote";
 @import "components/home/home-usecase";
@@ -50,7 +53,6 @@
 //shared
 @import "components/shared/demo";
 @import "components/shared/edd";
-@import "components/shared/closer";
 @import "components/shared/forms";
 @import "components/shared/slider-block";
 @import "components/shared/header-section";

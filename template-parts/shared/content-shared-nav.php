@@ -15,29 +15,21 @@ $logo_white = get_field('logo_white', 'options');
     <!-- STATIC Header -->
     <nav class="nav-static">
         <div class="nav-static__content">
-            <div class="nav-static__content__logo">
-                <a href="<?php echo get_home_url(); ?>">
+            <div class="nav-static__content__section">
+                <a href="<?php echo get_home_url(); ?>" class="brand-logo-link">
                     <img src="<?php echo $logo_white['url'] ?>" alt="Tour Track" />
                 </a>
             </div>
-            <div class="nav-static__content__right">
-                <div class="nav-static__content__right__links">
-                     <a href="<?php echo $documentation_link; ?>">Docs</a>
-                    <a href="<?php echo $pricing_page_link; ?>">Pricing & FAQ</a>
-                    
-                </div>
-                <div class="nav-static__content__right__cta">
-                    <a class="button button--outline contact-modal-button" href="<?php echo $contact_page_link ?>">
-                        Contact
-                    </a>
-                    <button class="button demo-modal-button">
-                        Live Demo
-                    </button>
-                </div>
-                <div class="nav-static__content__right__burger">
-                    <button class="burger"></button>
-                </div>
-
+            <div class="nav-static__content__section nav-static__content__section--links">
+                <a href="<?php echo $documentation_link; ?>">Docs</a>
+                <a href="<?php echo $pricing_page_link; ?>">Pricing & FAQ</a>
+                <a href="<?php echo $pricing_page_link; ?>">About</a>
+            </div>
+            <div class="nav-static__content__section">
+                <button class="button button--outline request-demo-button">
+                    Request Demo
+                </button>
+                <button class="burger"></button>
             </div>
         </div>
     </nav>

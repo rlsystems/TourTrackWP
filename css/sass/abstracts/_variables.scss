@@ -22,7 +22,7 @@ $color-dark: #0e1012;
 $color-dark-light: #181d22;
 
 $color-text-light: #b5c3d1;
-$color-text: #a2aeb9;
+$color-text: #b5c3d1;
 $color-text-dark: #788ca0;
 
 //$color-text: #788ca0; //original
@@ -43,8 +43,8 @@ $color-success: #00fc60;
 $color-error: #fc0000;
 
 //Gradients
-$gradient-primary: linear-gradient(90deg, rgba(0,241,130,1) 0%, rgba(0,180,255,1) 31%, rgba(126,0,255,1) 82%);
-$gradient-primary-transparent: linear-gradient(45deg, rgba($color-primary, .2), rgba(#44eebb, .2));
+$gradient-primary: linear-gradient(90deg, $color-primary 0%, #19ffcd 100%);
+$gradient-primary-light: linear-gradient(90deg, lighten($color-primary, 50%) 0%, lighten(#19ffcd, 15%) 100%);
 
 $gradient-secondary: linear-gradient(45deg, $color-primary, $color-primary-light-gradient);
 

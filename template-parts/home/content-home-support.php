@@ -9,18 +9,23 @@ $support_features = get_field('support_features');
 <!-- support Title / Grid -->
 <section class="feature-grid" id="section-features">
     <div class="feature-grid__content">
-        <!-- Title -->
-        <div class="feature-grid__content__top">
-            <h2 class="feature-grid__content__top__title title-primary gradient-text">
-                <?php echo $support_title; ?>
-            </h2>
-            <h3 class="feature-grid__content__top__subtitle subtext-primary">
-                <?php echo $support_subtitle; ?>
-            </h3>
+        <div class="feature-grid__content__top feature-grid__content__top--divider">
+            <div class="feature-grid__content__top__title-group">
+
+                <h2 class="title-primary gradient-text">
+                    <?php echo $support_title; ?>
+                </h2>
+
+                <p class="subtext-primary">
+                    <?php echo removePtags($support_subtitle); ?>
+                </p>
+            </div>
+
         </div>
 
+
         <!-- Grid -->
-        <div class="feature-grid__content__grid">
+        <div class="feature-grid__content__main">
 
             <?php foreach ($support_features as $item) :
                 $icon = $item['icon'];
@@ -28,14 +33,14 @@ $support_features = get_field('support_features');
                 $text = $item['text'];
             ?>
                 <!-- Feature -->
-                <div class="grid-feature">
-                    <div class="grid-feature__icon-area">
+                <div class="feature-card">
+                    <div class="feature-card__icon">
                         <?php echo $icon; ?>
                     </div>
-                    <div class="grid-feature__title title-quaternary">
+                    <div class="feature-card__title title-quaternary">
                         <?php echo $title; ?>
                     </div>
-                    <div class="grid-feature__text">
+                    <div class="feature-card__text">
                         <?php echo $text; ?>
                     </div>
                 </div>

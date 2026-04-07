@@ -14,24 +14,14 @@ get_header();
   get_template_part('template-parts/home/content', 'home-hero');
   ?>
 
-  <!-- features grid -->
+  <!-- Bento -->
   <?php
-  get_template_part('template-parts/home/content', 'home-features-grid');
+  get_template_part('template-parts/home/content', 'home-feature-bento');
   ?>
 
-  <!-- features row-->
+  <!-- Alternating -->
   <?php
-  get_template_part('template-parts/home/content', 'home-features-rows');
-  ?>
-
-  <!-- technology -->
-  <?php
-  get_template_part('template-parts/home/content', 'home-technology');
-  ?>
-
-  <!-- components (screens) -->
-  <?php
-  get_template_part('template-parts/home/content', 'home-components');
+  get_template_part('template-parts/home/content', 'home-feature-alternating');
   ?>
 
   <!-- Support -->
@@ -39,14 +29,19 @@ get_header();
   get_template_part('template-parts/home/content', 'home-support');
   ?>
 
-  <!-- Services-->
+  <!-- Screens -->
   <?php
-  get_template_part('template-parts/home/content', 'home-services');
+  get_template_part('template-parts/home/content', 'home-components');
+  ?>
+
+  <!-- Pricing-->
+  <?php
+  get_template_part('template-parts/home/content', 'home-pricing');
   ?>
 
   <!-- Closer -->
   <?php
-  get_template_part('template-parts/shared/content', 'shared-closer');
+  get_template_part('template-parts/home/content', 'home-closer');
   ?>
 
 
