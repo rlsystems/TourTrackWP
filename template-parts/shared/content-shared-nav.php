@@ -13,86 +13,40 @@ $logo_white = get_field('logo_white', 'options');
 
 
     <!-- STATIC Header -->
-    <nav class="nav-static">
-        <div class="nav-static__content">
-            <div class="nav-static__content__section">
+    <nav class="nav-main">
+        <div class="nav-main__content">
+            <div class="nav-main__content__section">
                 <a href="<?php echo get_home_url(); ?>" class="brand-logo-link">
                     <img src="<?php echo $logo_white['url'] ?>" alt="Tour Track" />
                 </a>
             </div>
-            <div class="nav-static__content__section nav-static__content__section--links">
-                <a href="<?php echo $documentation_link; ?>">Docs</a>
-                <a href="<?php echo $pricing_page_link; ?>">Pricing & FAQ</a>
-                <a href="<?php echo $pricing_page_link; ?>">About</a>
+            <div class="nav-main__content__section nav-main__content__section--links">
+                <a href="<?php echo $documentation_link; ?>">Documentation</a>
             </div>
-            <div class="nav-static__content__section">
-                <button class="button button--outline request-demo-button">
+            <div class="nav-main__content__section">
+                <button class="button button--outline">
                     Request Demo
                 </button>
-                <button class="burger"></button>
             </div>
         </div>
     </nav>
 
     <!-- FIXED Menu -->
-    <nav class="nav-fixed">
-        <div class="nav-fixed__content">
-            <div class="nav-fixed__content__logo">
-                <a href="<?php echo get_home_url(); ?>">
-                    <?php
-                    $logo_white = get_field('logo_white', 'options');
-                    ?>
-                    <img src="<?php echo $logo_white['url'] ?>" alt="asp nano" />
+    <nav class="nav-main nav-main--fixed">
+        <div class="nav-main__content">
+            <div class="nav-main__content__section">
+                <a href="<?php echo get_home_url(); ?>" class="brand-logo-link">
+                    <img src="<?php echo $logo_white['url'] ?>" alt="Tour Track" />
                 </a>
             </div>
-            <div class="nav-fixed__content__right">
-                <div class="nav-fixed__content__right__links">
-                    <a href="<?php echo $documentation_link; ?>">Docs</a>
-                    <a href="<?php echo $pricing_page_link; ?>">Pricing & FAQ</a>
-                </div>
-
-                <div class="nav-fixed__content__right__cta">
-                    <a class="button button--outline contact-modal-button" href="<?php echo $contact_page_link ?>">
-                        Contact
-                    </a>
-                    <button class="button demo-modal-button">
-                        Live Demo
-                    </button>
-
-                </div>
-                <div class="nav-fixed__content__right__burger">
-                    <button class="burger"></button>
-                </div>
+            <div class="nav-main__content__section nav-main__content__section--links">
+                <a href="<?php echo $documentation_link; ?>">Documentation</a>
+            </div>
+            <div class="nav-main__content__section">
+                <button class="button button--outline">
+                    Request Demo
+                </button>
             </div>
         </div>
-
     </nav>
-
-    <div class="mobile-menu">
-        <div class="mobile-menu__content">
-            <div class="mobile-menu__content__links">
-                <a href="<?php echo $documentation_link; ?>">Docs</a>
-                <a href="<?php echo $blog_link; ?>">Blog</a>
-                <a href="<?php echo $pricing_page_link; ?>">Pricing & FAQ</a>
-
-                <a href="<?php echo $account_page_link ?>">
-                    <?php echo (is_user_logged_in()) ? "Account" : "Sign In"; ?>
-                </a>
-            </div>
-            <div class="mobile-menu__content__cta">
-                <a class="button button--outline contact-modal-button" href="<?php echo $contact_page_link ?>">
-                    Contact
-                </a>
-                <?php if ('post' != get_post_type() && !is_page_template('template-blog.php')) : ?>
-                    <button class="button demo-modal-button">
-                        Live Demo
-                    </button>
-                <?php endif; ?>
-            </div>
-        </div>
-
-    </div>
-
-
-
 </header>

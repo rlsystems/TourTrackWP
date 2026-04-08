@@ -4,8 +4,8 @@ $bento_subtitle = get_field('bento_subtitle');
 $bento_items = get_field('bento_items');
 ?>
 
-<!-- Row Features -->
-<section class="feature-bento">
+<!-- Bento -->
+<section class="feature-bento" section-id="fleet-management">
     <div class="feature-bento__content">
 
         <!-- Title -->
@@ -20,13 +20,10 @@ $bento_items = get_field('bento_items');
             </div>
         </div>
 
-        <!-- bento -->
+        <!-- Bento Main -->
         <div class="feature-bento__content__main">
             <div class="bento">
-
-                <?php if ($bento_items) : ?>
-
-                    <?php
+                <?php if ($bento_items) : 
                     $first_two  = array_slice($bento_items, 0, 2);
                     $last_three = array_slice($bento_items, 2, 3);
                     ?>
@@ -41,7 +38,6 @@ $bento_items = get_field('bento_items');
                             $x_position = $item['x_position'];
                             $y_position = $item['y_position'];
                             $scale = $item['scale'] ? $item['scale'] : 90;
-
                         ?>
                             <div class="bento__col feature-card feature-card--highlight">
                                 <?php if ($image) : ?>
@@ -51,10 +47,9 @@ $bento_items = get_field('bento_items');
                                     </div>
                                 <?php endif; ?>
                                 <div class="bento__col__title-group">
-                                    <h2 class="title-quaternary"><?php echo $title; ?></h2>
-                                    <div class="subtext-quaternary"><?php echo $text; ?></div>
+                                    <h3 class="title-tertiary"><?php echo $title; ?></h3>
+                                    <div><?php echo $text; ?></div>
                                 </div>
-
                             </div>
                         <?php endforeach; ?>
                     </div>
@@ -69,7 +64,6 @@ $bento_items = get_field('bento_items');
                             $x_position = $item['x_position'];
                             $y_position = $item['y_position'];
                             $scale = $item['scale'] ? $item['scale'] : 50;
-
                         ?>
                             <div class="bento__col feature-card feature-card--highlight">
                                 <?php if ($image) : ?>
@@ -79,18 +73,14 @@ $bento_items = get_field('bento_items');
                                     </div>
                                 <?php endif; ?>
                                 <div class="bento__col__title-group">
-                                    <h2 class="title-quaternary"><?php echo $title; ?></h2>
-                                    <div class="subtext-quaternary"><?php echo $text; ?></div>
+                                    <h2 class="title-tertiary"><?php echo $title; ?></h2>
+                                    <div><?php echo $text; ?></div>
                                 </div>
-
                             </div>
                         <?php endforeach; ?>
                     </div>
-
                 <?php endif; ?>
-
             </div>
         </div>
-
     </div>
 </section>

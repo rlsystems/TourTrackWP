@@ -5,9 +5,8 @@
     color: #fff;
     @media only screen and (max-width: $bp-medium) {
         font-size: 4rem;
-        line-height: 4.6rem;
+        line-height: 5rem;
     }
-
 }
 
 .title-primary {
@@ -17,47 +16,26 @@
     margin-bottom: 1.5rem;
     @media only screen and (max-width: $bp-medium) {
         font-size: 4rem;
-        line-height: 4.6rem;
+        line-height: 5rem;
     }
 
 }
+
 
 .title-secondary {
-    color: $color-white;
-    font-size: 4rem;
-    line-height: 5rem;
-    font-weight: 500;
-    margin-bottom: 1.5rem;
-    @media only screen and (max-width: $bp-medium) {
-        font-size: 2.4rem;
-        line-height: 3rem;
-    }
-}
-
-.title-tertiary {
     color: $color-white;
     font-size: 3rem;
     line-height: 4rem;
     font-weight: 500;
     margin-bottom: 1.5rem;
-
-    @media only screen and (max-width: $bp-medium) {
-        font-size: 1.8rem;
-        line-height: 2.4rem;
-    }
 }
 
-.title-quaternary {
+.title-tertiary {
     font-size: 2rem;
     line-height: 2.6rem;
     font-weight: 500;
     color: $color-white;
     margin-bottom: 1.5rem;
-    
-    @media only screen and (max-width: $bp-medium) {
-        font-size: 1.6rem;
-        line-height: 2.2rem;
-    }
 }
 
 .subtext-primary {
@@ -66,45 +44,29 @@
     line-height: 3rem;
     font-weight: 500;
 
-    // @media only screen and (max-width: $bp-medium) {
-    //     font-size: 2rem;
-    //     line-height: 2.6rem;
-    // }
+    @media only screen and (max-width: $bp-medium) {
+        font-size: 2rem;
+        line-height: 2.6rem;
+    }
 }
 .subtext-secondary {
     color: $color-text;
     font-size: 2.2rem;
     line-height: 3rem;
     font-weight: 500;
-
-    // @media only screen and (max-width: $bp-medium) {
-    //     font-size: 1.6rem;
-    //     line-height: 2.2rem;
-    // }
-
 }
 .subtext-tertiary {
     color: $color-white;
     font-size: 1.8rem;
     line-height: 2.6rem;
     font-weight: 400;
-
-    @media only screen and (max-width: $bp-medium) {
-        font-size: 1.6rem;
-        line-height: 2.2rem;
-    }
 }
 
-.subtext-quaternary {
-    font-size: 1.6rem;
-    line-height: 2.4rem;
-    font-weight: 400;
-
-    @media only screen and (max-width: $bp-medium) {
-        font-size: 1.4rem;
-        line-height: 2.2rem;
-    }
-}
+// .subtext-quaternary {
+//     font-size: 1.6rem;
+//     line-height: 2.4rem;
+//     font-weight: 400;
+// }
 
 
 // Utility classes for quick typography adjustments

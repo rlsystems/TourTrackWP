@@ -40,10 +40,13 @@
       grid-template-columns: 1fr 1fr 1fr;
       @media only screen and (max-width: $bp-medium) {
         grid-template-columns: 1fr;
+        & .bento__col__image-area__accent-image {
+          display: none;
+        }
       }
 
       & .bento__col__image-area__accent-image {
-        width: 60%; 
+        width: 60%;
       }
     }
   }
@@ -66,7 +69,15 @@
         height: auto;
         width: 100%;
         object-fit: cover;
+        object-position: bottom;
         border-radius: 1rem;
+
+        @media only screen and (max-width: $bp-medium) {
+          max-height: 35rem;
+        }
+        @media only screen and (max-width: $bp-small) {
+          max-height: 30rem;
+        }
       }
       &__accent-image {
         position: absolute;
@@ -80,6 +91,7 @@
       display: flex;
       justify-content: center;
       flex-direction: column;
+      width: 100%;
     }
   }
 }

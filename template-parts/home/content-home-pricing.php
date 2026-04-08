@@ -3,30 +3,25 @@ $pricing_title = get_field('pricing_title');
 $pricing_subtitle = get_field('pricing_subtitle');
 $pricing_amount = get_field('pricing_amount');
 $pricing_checklist = get_field('pricing_checklist');
-
 ?>
 
-<section class="feature-grid">
+<section class="feature-grid" section-id="pricing">
     <div class="feature-grid__content">
+
+        <!-- Title -->
         <div class="feature-grid__content__top feature-grid__content__top--divider">
-
             <div class="feature-grid__content__top__title-group">
-
                 <h2 class="title-primary gradient-text">
                     <?php echo $pricing_title; ?>
                 </h2>
-
                 <p class="subtext-primary">
                     <?php echo removePtags($pricing_subtitle); ?>
                 </p>
             </div>
         </div>
 
-
+        <!-- Price Cards -->
         <div class="feature-grid__content__main feature-grid__content__main--pricing-grid">
-
-
-            <!-- Price -->
             <div class="pricing-card">
                 <div class="pricing-card__title-group">
                     <div class="pricing-card__title-group__amount">
@@ -86,18 +81,11 @@ $pricing_checklist = get_field('pricing_checklist');
                 <div class="annual-plan__snippet">
                     <div class="title-quaternary">Start with 60 days, decide anytime</div>
                     <div class="subtext-quaternary">
-
                         Try TourTrack free for 60 days. No credit card required. If you decide to continue, you can choose between our monthly or annual plans. Cancel anytime.
                     </div>
                 </div>
-
             </div>
-
-
-
-
+            
         </div>
-
     </div>
-
 </section>

@@ -1,19 +1,15 @@
 <?php
-$components_title = get_field('components_title'); // components
+$components_title = get_field('components_title');
 $components_subtitle = get_field('components_subtitle');
-
 $components_gallery = get_field('components_gallery');
-
 ?>
 
-
-<!-- Frontend Gallery (slider block) -->
+<!-- Gallery (slider block) -->
 <section class="slider-block">
     <div class="slider-block__content">
 
-        <!-- Top - Title/Nav -->
+        <!-- Top -->
         <div class="slider-block__content__top">
-            <!-- Title -->
             <div class="slider-block__content__top__title-group" style="max-width: 90rem;">
                 <h2 class="title-primary gradient-text">
                     <?php echo $components_title; ?>
@@ -21,6 +17,8 @@ $components_gallery = get_field('components_gallery');
                 <div class="subtext-primary" style="margin-bottom: 3rem;">
                     <?php echo $components_subtitle; ?>
                 </div>
+
+                <!-- Category Buttons -->
                 <div class="component-filter">
                     <button class="alternate-button component-filter-button active" group="all">
                         All
@@ -60,7 +58,6 @@ $components_gallery = get_field('components_gallery');
 
         <!-- Slider Area -->
         <div class="slider-block__content__slider">
-
             <!-- Swiper -->
             <div class="swiper prevent-select" id="components-gallery-slider">
                 <div class="swiper-wrapper">
@@ -68,14 +65,12 @@ $components_gallery = get_field('components_gallery');
                     $count = 0;
                     foreach ($components_gallery as $image) :
                     ?>
-                        <!-- Image -->
                         <div class="glass-frame swiper-slide component-slide" group="<?php echo $image['caption'] ?>">
                             <img src="<?php echo $image['url'] ?>" alt="<?php echo $image['alt'] ?>">
                             <div class="component-slide__caption">
                                 <?php echo $image['title'] ?>
                             </div>
                         </div>
-
                     <?php
                         $count++;
                     endforeach; ?>

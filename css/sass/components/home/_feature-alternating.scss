@@ -18,7 +18,11 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8rem;
+      gap: 10rem;
+
+      @media only screen and (max-width: $bp-medium) {
+        gap: 6rem;
+      }
 
       & .alternating-item:nth-child(odd) {
         & .alternating-item__image-area {
@@ -101,11 +105,11 @@
     width: 100%;
     display: flex;
     justify-content: center;
-
+    align-items: center;
     &__wrapper {
       position: relative;
       width: fit-content;
-      
+      height: fit-content;
       &__main-image {
         height: auto;
         width: 100%;

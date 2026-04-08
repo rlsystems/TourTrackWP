@@ -1,6 +1,6 @@
 jQuery(document).ready(function ($) {
   const body = document.querySelector("#body");
-  const navFixed = document.querySelector(".nav-fixed");
+  const navFixed = document.querySelector(".nav-main--fixed");
   const closeDemoButtons = document.querySelectorAll(".demo-close-button");
   const demo = document.querySelector(".demo");
   const burgerMenus = [...document.querySelectorAll(".burger")];

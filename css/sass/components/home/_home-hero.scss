@@ -10,10 +10,9 @@
     padding-top: 20rem;
     justify-content: center;
     align-items: center;
-    // @media only screen and (max-width: $bp-medium) {
-    //   grid-template-columns: 100%;
-    //   padding-top: 12rem;
-    // }
+    @media only screen and (max-width: $bp-medium) {
+      padding-top: 16rem;
+    }
 
     &__copy {
       display: flex;
