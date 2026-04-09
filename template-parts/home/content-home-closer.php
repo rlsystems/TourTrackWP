@@ -1,6 +1,8 @@
 <?php
 $closer_title = get_field('closer_title');
 $closer_subtitle = get_field('closer_subtitle');
+$contact_page_link = get_field('contact_page_link', 'options');
+
 ?>
 <section class="closer">
     <div class="closer__content">
@@ -15,7 +17,7 @@ $closer_subtitle = get_field('closer_subtitle');
             </div>
         </div>
         <div class="closer__content__main">
-            <button class="button">Request a Live Demo</button>
+            <a class="button" href="<?php echo $contact_page_link; ?>">Request a Live Demo</a>
         </div>
     </div>
 </section>

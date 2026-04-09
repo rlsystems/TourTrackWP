@@ -7,12 +7,11 @@
     max-width: $content-max;
     display: flex;
     flex-direction: column;
-    padding-top: 20rem;
+    
     justify-content: center;
     align-items: center;
-    @media only screen and (max-width: $bp-medium) {
-      padding-top: 16rem;
-    }
+
+
 
     &__copy {
       display: flex;

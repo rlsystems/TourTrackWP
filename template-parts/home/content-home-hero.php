@@ -11,7 +11,7 @@ $ksps = get_field('ksps');
 ?>
 
 <!-- Hero Section -->
-<section class="home-hero" section-id="top">
+<section class="home-hero initial-section" section-id="top">
     <div class="home-hero__content">
 
         <!-- Copy -->
@@ -63,14 +63,14 @@ $ksps = get_field('ksps');
                 $title = $item['title'];
                 $text = $item['text'];
             ?>
-                <div class="feature-card">
-                    <div class="feature-card__icon">
+                <div class="feature-card ksp-card">
+                    <div class="ksp-card__icon">
                         <?php echo $icon; ?>
                     </div>
-                    <h3 class="feature-card__title title-tertiary">
+                    <h3 class="ksp-card__title title-tertiary">
                         <?php echo $title; ?>
                     </h3>
-                    <div class="feature-card__text">
+                    <div class="ksp-card__text">
                         <?php echo $text; ?>
                     </div>
                 </div>

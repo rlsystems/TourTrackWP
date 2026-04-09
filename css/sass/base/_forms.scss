@@ -2,25 +2,28 @@
     font-family: $font-primary;
     font-size: 16px;
     background-color: transparent !important;
+    width: 100% !important;
 
+    & label {
+        margin-bottom: .7rem !important;
+    }
 
     & input,
-    textarea {
+    textarea, select {
         letter-spacing: 0.1rem !important;
         font-family: $font-primary !important;
-        min-height: 6rem;
-        border-radius: 1rem !important;
+        min-height: 5rem;
+        border-radius: .5rem !important;
         border-color: rgba($color-text, 0.2) !important;
-        background-color: $color-dark-light !important;
-        color: $color-white !important;
-        padding-left: 2rem !important;
+        background-color: $color-grey-light !important;
+        color: $color-dark !important;
+        padding-left: 1.5rem !important;
 
         &:focus {
             border-color: rgba($color-primary, 0.9) !important;
         }
         &::placeholder {
-            /* Chrome, Firefox, Opera, Safari 10.1+ */
-            color: $color-grey-light !important;
+            color: $color-dark !important;
             opacity: 1; /* Firefox */
         }
     }
@@ -31,10 +34,12 @@
 
     & .wpforms-submit-spinner {
         position: absolute !important;
-        //display: block !important;
         left: 50% !important;
         transform: translateX(-50%) !important;
         bottom: -4rem !important;
+        color: $color-secondary !important;
+          filter: brightness(0) saturate(100%) invert(48%) sepia(79%) saturate(500%) hue-rotate(180deg);
+
     }
 
     & button {

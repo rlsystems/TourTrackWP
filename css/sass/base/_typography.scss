@@ -2,7 +2,7 @@
     font-size: 5rem;
     line-height: 6rem;
     font-weight: 500;
-    color: #fff;
+    color: $color-white;
     @media only screen and (max-width: $bp-medium) {
         font-size: 4rem;
         line-height: 5rem;
@@ -14,6 +14,7 @@
     line-height: 6rem;
     font-weight: 500;
     margin-bottom: 1.5rem;
+    color: $color-white;
     @media only screen and (max-width: $bp-medium) {
         font-size: 4rem;
         line-height: 5rem;
@@ -62,26 +63,16 @@
     font-weight: 400;
 }
 
-// .subtext-quaternary {
-//     font-size: 1.6rem;
-//     line-height: 2.4rem;
-//     font-weight: 400;
-// }
-
-
 // Utility classes for quick typography adjustments
 .gradient-text {
     background-color: $color-primary;
     background-image: $gradient-primary;
     background-size: 100%;
     background-repeat: repeat;
-
-    /* Use the text as a mask for the background. */
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     -moz-background-clip: text;
     -moz-text-fill-color: transparent;
-
 }
 
 .bold-highlight-text {
@@ -136,4 +127,31 @@ p {
     & a {
         color: $color-gold !important;
     }
+}
+
+.generic-content {
+  padding-top: 2rem;
+  padding-bottom: 12rem;
+  max-width: $content-max-small;
+  width: 100%;
+  & h3,
+  h4 {
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    color: $color-white;
+  }
+
+  & p:not(:last-child) {
+    margin-bottom: 4rem;
+  }
+
+  & ul {
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+    padding-left: 6rem;
+
+    & li {
+      padding-bottom: 2rem;
+    }
+  }
 }

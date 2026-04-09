@@ -22,28 +22,33 @@ function removePtags($text)
 
 function generateIndex($html)
 {
-    preg_match_all('/<h([1-6])([^>]*)>(.*?)<\/h[1-6]>/i', $html, $matches, PREG_SET_ORDER);
+    preg_match_all('/<h2([^>]*)>(.*?)<\/h2>/i', $html, $matches, PREG_SET_ORDER);
+
     $index = "<ul>";
-    $prev = 2;
     $count = 0;
+
     foreach ($matches as $match) {
-        $curr = $match[1];
-        $attributes = $match[2];
-        $text = strip_tags($match[3]);
+        $attributes = $match[1];
+        $text = strip_tags($match[2]);
+
         $slug = strtolower(str_replace("--", "-", preg_replace('/[^\da-z&]/i', '-', str_replace('&', 'and', $text))));
+
         $anchor = '<div name="' . $slug . '" class="toc-link">' . $text . '</div>';
-        $replacement = "<h{$curr}{$attributes}>{$anchor}</h{$curr}>";
+        $replacement = "<h2{$attributes}>{$anchor}</h2>";
+
         $html = str_replace($match[0], $replacement, $html);
-        $prev <= $curr ?: $index .= str_repeat('</ul>', ($prev - $curr));
-        $prev >= $curr ?: $index .= "<ul>";
-        $index .= '<li class="aside-title ' . $slug . ' ' . ($count == 0 ? "active" : "") . '"><a href="#' . $slug . '" class="toc-link">' . $text . '</a></li>';
-        $prev = $curr;
+
+        $index .= '<li class="aside-title ' . $slug . ' ' . ($count == 0 ? "active" : "") . '">
+            <a href="#' . $slug . '" class="toc-link">' . $text . '</a>
+        </li>';
+
         $count++;
     }
+
     $index .= "</ul>";
+
     return ["html" => $html, "index" => $index];
 }
-
 
 
 // slugify text

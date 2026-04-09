@@ -1,10 +1,7 @@
 <?php
-$account_page_link = get_field('account_page_link', 'options');
-$pricing_page_link = get_field('pricing_page_link', 'options');
-$contact_page_link = get_field('contact_page_link', 'options');
 $documentation_link = get_field('documentation_link', 'options');
-$blog_link = get_field('blog_link', 'options');
 $logo_white = get_field('logo_white', 'options');
+$contact_page_link = get_field('contact_page_link', 'options');
 
 ?>
 
@@ -24,9 +21,9 @@ $logo_white = get_field('logo_white', 'options');
                 <a href="<?php echo $documentation_link; ?>">Documentation</a>
             </div>
             <div class="nav-main__content__section">
-                <button class="button button--outline">
+                <a class="button button--outline" href="<?php echo $contact_page_link; ?>">
                     Request Demo
-                </button>
+                </a>
             </div>
         </div>
     </nav>
@@ -43,9 +40,9 @@ $logo_white = get_field('logo_white', 'options');
                 <a href="<?php echo $documentation_link; ?>">Documentation</a>
             </div>
             <div class="nav-main__content__section">
-                <button class="button button--outline">
+                <a class="button button--outline" href="<?php echo $contact_page_link; ?>">
                     Request Demo
-                </button>
+                </a>
             </div>
         </div>
     </nav>

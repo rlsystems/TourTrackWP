@@ -1,45 +1,45 @@
-.block {
-  @include flexBlock;
+// .block {
+//   @include flexBlock;
 
-  &__content {
-    @include flexPadding;
-    max-width: $content-max;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-  }
+//   &__content {
+//     @include flexPadding;
+//     max-width: $content-max;
+//     display: flex;
+//     align-items: center;
+//     flex-direction: column;
+//   }
 
-  &__grid-content {
-    @include flexPadding;
-    max-width: $content-max;
-    display: grid;
-  }
-}
+//   &__grid-content {
+//     @include flexPadding;
+//     max-width: $content-max;
+//     display: grid;
+//   }
+// }
 
-.grid-2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
-  width: 100%;
-}
+// .grid-2 {
+//   display: grid;
+//   grid-template-columns: 1fr 1fr;
+//   gap: 2rem;
+//   width: 100%;
+// }
 
-.grid-3 {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 2rem;
-  width: 100%;
+// .grid-3 {
+//   display: grid;
+//   grid-template-columns: 1fr 1fr 1fr;
+//   gap: 2rem;
+//   width: 100%;
 
-  @media only screen and (max-width: $bp-small) {
-    grid-template-columns: 1fr;
-  }
-}
+//   @media only screen and (max-width: $bp-small) {
+//     grid-template-columns: 1fr;
+//   }
+// }
 
-.grid-4 {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  gap: 2rem;
-  width: 100%;
-}
+// .grid-4 {
+//   display: grid;
+//   grid-template-columns: 1fr 1fr 1fr 1fr;
+//   gap: 2rem;
+//   width: 100%;
+// }
 
 .glass-frame {
   border-radius: 2.5rem;
@@ -50,7 +50,7 @@
   padding-bottom: 0;
 
   @media only screen and (max-width: $bp-small) {
-    padding: .5rem;
+    padding: 0.5rem;
   }
 
   & img {
@@ -62,156 +62,26 @@
   }
 }
 
-.feature-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 3rem;
-  text-align: start;
-  width: 100%;
-  border-radius: 1rem;
-  background-color: rgba($color-primary, 0.1);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
 
-  &__icon {
-    margin-bottom: 2rem;
-    height: 7rem;
-    width: 7rem;
-    border-radius: 0.5rem;
-    background-color: rgba($color-primary, 0.1);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    & svg {
-      & g,
-      polyline {
-        color: $color-primary !important;
-      }
-      width: 3.6rem;
-      height: 3.6rem;
-    }
-  }
-
-  &__title {
-    text-align: center;
-  }
-
-  &__text {
-    text-align: center;
+.initial-section {
+  padding-top: 20rem;
+  @media only screen and (max-width: $bp-medium) {
+    padding-top: 16rem;
   }
 }
 
-.pricing-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 3rem 5rem;
-  text-align: start;
+.guides-top-grid {
+  @include flexPadding;
   width: 100%;
-  border-radius: 1rem;
-  background-color: rgba($color-primary, 0.1);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
-  color: $color-white;
-
-  &__title-group {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding-bottom: 2rem;
-    margin-bottom: 2rem;
-    border-bottom: 1px solid rgba($color-white, 0.3);
-
-    &--annual {
-      border-bottom: none;
-      padding-bottom: 1rem;
-      margin-bottom: 1rem;
-      & .pricing-card__title-group__amount {
-        flex-direction: column;
-        align-items: center;
-        gap: 0;
-        margin-bottom: 0;
-      }
-      & .pricing-card__title-group__amount__number {
-        color: $color-secondary;
-        font-size: 3.5rem;
-      }
-    }
-
-    &__amount {
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      gap: 1rem;
-      font-weight: 500;
-      margin-bottom: 1rem;
-      &__number {
-        font-size: 5rem;
-        line-height: 5rem;
-      }
-      &__rate {
-        font-size: 2.5rem;
-        line-height: 3.5rem;
-      }
-    }
-    &__subtitle {
-      text-align: center;
-      color: $color-text;
-      font-size: 1.8rem;
-    }
-  }
-
-  &__checklist-title {
-    color: $color-white;
-    font-size: 1.8rem;
-    font-weight: 500;
-    width: 100%;
-    text-align: start;
-    margin-bottom: 1rem;
-  }
-
-  &__checklist {
-    display: grid;
-    gap: 1rem;
-    margin-bottom: 4rem;
-    width: 100%;
-    font-size: 1.8rem;
-
-    &__item {
-      display: grid;
-      grid-template-columns: min-content 1fr;
-      gap: 1.5rem;
-      color: $color-text;
-      & svg {
-        color: $color-primary;
-        width: 2.2rem;
-        height: 2.2rem;
-      }
-    }
-  }
-
-  &__cta {
-    display: flex;
-    width: 100%;
-
-    & button {
-      width: 100%;
-    }
-  }
-}
-
-.annual-plan {
-  display: grid;
-  grid-template-rows: min-content 1fr;
-  gap: 4rem;
+  max-width: $content-max;
   text-align: center;
+  column-count: 2;
+  gap: 4rem;
+  margin-bottom: 12rem; 
 
-  // &__snippet {
-  //   display: flex;
-  //   flex-direction: column;
-  //   justify-content: center;
-  // }
+  @media only screen and (max-width: $bp-medium) {
+    column-count: 1;
+      margin-bottom: 4rem;
+
+  }
 }

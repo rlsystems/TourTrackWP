@@ -44,11 +44,33 @@
         max-width: 90rem;
       }
 
+      &--contact-grid {
+        grid-template-columns: 1fr 1fr;
+        margin-bottom: 12rem;
+
+        @media only screen and (max-width: $bp-medium) {
+          & .form-card {
+            order: -1;
+          }
+          margin-bottom: 6rem;
+        }
+      }
+
+      &--generic {
+        grid-template-columns: 1fr !important;
+        max-width: 90rem;
+        justify-items: center;
+        margin-bottom: 12rem;
+        gap: 8rem;
+      }
+
+      
+
       @media only screen and (max-width: $bp-large) {
         grid-template-columns: 1fr 1fr;
       }
 
-      @media only screen and (max-width: $bp-small) {
+      @media only screen and (max-width: $bp-medium) {
         grid-template-columns: 1fr;
       }
     }

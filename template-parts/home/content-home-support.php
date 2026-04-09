@@ -28,14 +28,14 @@ $support_features = get_field('support_features');
                 $text = $item['text'];
             ?>
                 <!-- Feature -->
-                <div class="feature-card">
-                    <div class="feature-card__icon">
+                <div class="feature-card ksp-card">
+                    <div class="ksp-card__icon">
                         <?php echo $icon; ?>
                     </div>
-                    <h3 class="feature-card__title title-tertiary">
+                    <h3 class="ksp-card__title title-tertiary">
                         <?php echo $title; ?>
                     </h3>
-                    <div class="feature-card__text">
+                    <div class="ksp-card__text">
                         <?php echo $text; ?>
                     </div>
                 </div>

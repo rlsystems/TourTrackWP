@@ -3,6 +3,8 @@ $pricing_title = get_field('pricing_title');
 $pricing_subtitle = get_field('pricing_subtitle');
 $pricing_amount = get_field('pricing_amount');
 $pricing_checklist = get_field('pricing_checklist');
+$contact_page_link = get_field('contact_page_link', 'options');
+
 ?>
 
 <section class="feature-grid" section-id="pricing">
@@ -22,7 +24,7 @@ $pricing_checklist = get_field('pricing_checklist');
 
         <!-- Price Cards -->
         <div class="feature-grid__content__main feature-grid__content__main--pricing-grid">
-            <div class="pricing-card">
+            <div class="feature-card pricing-card">
                 <div class="pricing-card__title-group">
                     <div class="pricing-card__title-group__amount">
                         <div class="pricing-card__title-group__amount__number">
@@ -54,13 +56,13 @@ $pricing_checklist = get_field('pricing_checklist');
                     <?php endforeach; ?>
                 </ul>
                 <div class="pricing-card__cta">
-                    <button class="button">Start 60-Day Free Trial</button>
+                    <a class="button" href="<?php echo $contact_page_link; ?>">Start 60-Day Free Trial</a>
                 </div>
             </div>
 
             <!-- Annual -->
-            <div class="annual-plan">
-                <div class="pricing-card">
+            <div class="split-feature">
+                <div class="feature-card pricing-card">
                     <div class="pricing-card__title-group pricing-card__title-group--annual">
                         <div class="pricing-card__title-group__amount">
                             <div class="pricing-card__title-group__amount__rate">
@@ -75,12 +77,12 @@ $pricing_checklist = get_field('pricing_checklist');
                         </div>
                     </div>
                     <div class="pricing-card__cta">
-                        <button class="button">Start 60-Day Free Trial</button>
+                    <a class="button" href="<?php echo $contact_page_link; ?>">Start 60-Day Free Trial</a>
                     </div>
                 </div>
-                <div class="annual-plan__snippet">
-                    <div class="title-quaternary">Start with 60 days, decide anytime</div>
-                    <div class="subtext-quaternary">
+                <div class="split-feature__snippet">
+                    <div class="title-tertiary">Start with 60 days, decide anytime</div>
+                    <div>
                         Try TourTrack free for 60 days. No credit card required. If you decide to continue, you can choose between our monthly or annual plans. Cancel anytime.
                     </div>
                 </div>

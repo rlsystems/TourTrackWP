@@ -8,29 +8,31 @@ get_header();
 
 <?php
 $title = get_the_title();
-//$data = tour_track_get_data();
-//console_log($data);
+
 ?>
 
 <main class="page-generic">
 
-    <section class="generic-hero">
-        <h1 class="generic-hero__content">
-            <div class="generic-hero__content__title"><?php echo $title; ?></div>
-        </h1>
-    </section>
+    <section class="feature-grid initial-section">
+        <div class="feature-grid__content">
 
+            <!-- Title -->
+            <div class="feature-grid__content__top" style="margin-top: 0;">
+                <div class="feature-grid__content__top__title-group">
+                    <h1 class="title-primary">
+                        <?php echo $title; ?>
+                    </h1>
+                </div>
+            </div>
 
-
-    <section class="generic-main">
-        <div class="generic-main__content">
-            <?php echo the_content() ?>
-
+            <!-- Main -->
+            <div class="feature-grid__content__main feature-grid__content__main--generic">
+                <div class="generic-content">
+                    <?php echo the_content() ?>
+                </div>
+            </div>
         </div>
-
     </section>
-
-
 
 </main>
 
