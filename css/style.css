@@ -67,9 +67,9 @@ body {
   position: relative;
   background-color: #0e1012; }
   body::before {
-    content: '';
+    content: "";
     position: fixed;
-    inset: 0;
+    inset: -50px 0 0 0;
     z-index: -1;
     background: radial-gradient(at bottom left, #26394b 0%, #0e1012 50%); }
   body.logged-in .nav-fixed {

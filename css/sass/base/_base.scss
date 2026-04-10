@@ -28,9 +28,9 @@ body {
   background-color: $color-dark; // fallback
 
   &::before {
-    content: '';
+    content: "";
     position: fixed;
-    inset: 0; // top/right/bottom/left: 0
+    inset: -50px 0 0 0;
     z-index: -1;
     background: radial-gradient(at bottom left, #26394b 0%, $color-dark 50%);
   }
