@@ -59,18 +59,19 @@ html {
 body {
   font-family: "Metropolis", sans-serif;
   color: #b5c3d1;
-  background-color: #0e1012;
   font-weight: 400;
   font-size: 1.6rem;
   line-height: 2.6rem;
   height: 100%;
   transition: all 0.3s ease-in;
   position: relative;
-  background: radial-gradient(at bottom left, #26394b 0%, #0e1012 50%);
-  background-attachment: fixed;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 100vh; }
+  background-color: #0e1012; }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(at bottom left, #26394b 0%, #0e1012 50%); }
   body.logged-in .nav-fixed {
     margin-top: 32px; }
     @media only screen and (max-width: 800px) {
@@ -2096,7 +2097,7 @@ p {
     display: flex;
     flex-direction: column;
     gap: 3rem;
-    z-index: 10; }
+    z-index: 1; }
     @media only screen and (max-width: 50em) {
       .closer__content {
         padding: 0 2rem; } }
