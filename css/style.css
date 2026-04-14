@@ -209,7 +209,7 @@ input {
   @media only screen and (max-width: 50em) {
     .title-hero {
       font-size: 4rem;
-      line-height: 5rem; } }
+      line-height: 4.5rem; } }
 
 .title-primary {
   font-size: 5rem;
@@ -220,7 +220,7 @@ input {
   @media only screen and (max-width: 50em) {
     .title-primary {
       font-size: 4rem;
-      line-height: 5rem; } }
+      line-height: 4.5rem; } }
 
 .title-secondary {
   color: #fff;
