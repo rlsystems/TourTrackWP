@@ -22,7 +22,7 @@ $ksps = get_field('ksps');
             <h2 class="subtext-primary">
                 <?php echo removePtags($sub_title_text); ?>
             </h2>
-            <div class="home-hero__content__copy__cta">
+            <div class="home-hero__content__copy__cta" style="display: none;">
                 <button class="button demo-modal-button">
                     Watch 2-Minute Overview
                 </button>
@@ -30,7 +30,7 @@ $ksps = get_field('ksps');
         </div>
 
         <!-- Image Slider -->
-        <div class="home-hero__content__screen">
+        <div class="home-hero__content__screen" style="margin-top: 6rem;">
             <div class="home-hero__content__screen__frame glass-frame">
                 <img src="<?php echo $hero_screen_initial['url'] ?>" alt="<?php echo $hero_screen_initial['alt'] ?>">
             </div>

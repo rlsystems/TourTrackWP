@@ -110,7 +110,7 @@ endforeach;
             </aside>
 
             <!-- Mobile -->
-            <button class="mobile-page-nav-button" id="guideButton">
+            <button class="alternate-button guide__nav-button" id="guideButton">
                 <svg>
                     <use xlink:href="<?php echo bloginfo('template_url') ?>/css/sprite.svg#icon-book"></use>
                 </svg>

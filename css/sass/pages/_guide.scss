@@ -442,6 +442,19 @@
       }
     }
   }
+
+  // mobile docs menu
+  &__nav-button {
+    display: none;
+    position: fixed;
+    bottom: 1.5rem;
+    left: 2rem;
+    z-index: 60;
+    background-color: $color-dark-light;
+    @media only screen and (max-width: $bp-medium) {
+      display: flex;
+    }
+  }
 }
 
 // Guide title
@@ -545,47 +558,16 @@
   }
 }
 
-// mobile docs menu
-.mobile-page-nav-button {
-  display: none;
-  justify-content: center;
-  align-items: center;
-  outline: none;
-  height: 6rem;
-  width: 6rem;
-  border: 0px;
-  padding: 0px;
-  transition: all 250ms ease-out;
-  cursor: pointer;
-  position: relative;
-  background-color: $color-dark-light;
-  border-radius: 50%;
-  position: fixed;
-  bottom: 1.5rem;
-  left: 2rem;
-  z-index: 60;
-  border: 1px solid $color-grey-dark;
-
-  @media only screen and (max-width: $bp-medium) {
-    display: flex;
-  }
-  & svg {
-    height: 2.4rem;
-    width: 2.4rem;
-    color: $color-grey;
-    fill: $color-grey;
-  }
-}
-
 .mobile-page-nav-menu {
   display: none;
   z-index: 500;
   background-color: $color-dark-light;
   border-right: 1px solid rgba($color-grey, 0.2);
-  padding: 2rem 3rem;
+  padding: 1rem 3rem;
   padding-bottom: 12rem;
   list-style: none;
   height: 100vh;
+  width: 28rem;
   flex-direction: column;
   position: fixed;
   transform: translateX(-100%);
@@ -634,8 +616,8 @@
 
   & .mobile-close-button {
     position: absolute;
-    top: 0.5rem;
-    right: 0.5rem;
+    top: 1rem;
+    right: 1rem;
     z-index: 51;
     & svg {
       color: $color-white !important;

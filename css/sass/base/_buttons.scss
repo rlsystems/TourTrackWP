@@ -129,7 +129,12 @@
   gap: 1rem;
   cursor: pointer;
   align-items: center;
-
+  & svg {
+    height: 2.4rem;
+    width: 2.4rem;
+    color: $color-grey;
+    fill: $color-grey;
+  }
 
 
   &:link,

@@ -18,11 +18,11 @@ $contact_page_link = get_field('contact_page_link', 'options');
                 </a>
             </div>
             <div class="nav-main__content__section nav-main__content__section--links">
-                <a href="<?php echo $documentation_link; ?>">Documentation</a>
+                <a href="<?php echo $documentation_link; ?>"> <span class="nav-text-desktop">Documentation</span><span class="nav-text-mobile">Docs</span></a>
             </div>
             <div class="nav-main__content__section">
                 <a class="button button--outline" href="<?php echo $contact_page_link; ?>">
-                    Request Demo
+                    <span class="nav-text-desktop">Request Demo</span><span class="nav-text-mobile">Demo</span>
                 </a>
             </div>
         </div>

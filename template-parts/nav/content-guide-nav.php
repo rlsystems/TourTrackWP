@@ -5,7 +5,7 @@ $currentPost = get_post();
 $logo_white = get_field('logo_white', 'options');
 ?>
 <div class="mobile-page-nav-menu">
-    <button class="mobile-close-button icon-button ">
+    <button class="mobile-close-button alternate-button ">
         <svg>
             <use xlink:href="<?php echo bloginfo('template_url') ?>/css/sprite.svg#icon-x"></use>
         </svg>

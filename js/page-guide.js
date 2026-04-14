@@ -2,7 +2,7 @@ jQuery(document).ready(function ($) {
   const sidenav = document.querySelector(".guide__content__sidenav ul");
   const guideCloseButton = document.querySelector(".mobile-close-button");
   const guideMobileMenu = page_vars.isBlog ? document.querySelector(".blog-mobile-menu") : document.querySelector(".mobile-page-nav-menu");
-  const guideOpenButton = document.querySelector(".mobile-page-nav-button");
+  const guideOpenButton = document.querySelector("#guideButton");
 
   // secondary navigation 
   guideCloseButton.addEventListener("click", () => {

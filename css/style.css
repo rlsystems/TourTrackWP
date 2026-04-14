@@ -432,6 +432,11 @@ p {
   gap: 1rem;
   cursor: pointer;
   align-items: center; }
+  .alternate-button svg {
+    height: 2.4rem;
+    width: 2.4rem;
+    color: #cacaca;
+    fill: #cacaca; }
   .alternate-button:link, .alternate-button:visited {
     color: rgba(255, 255, 255, 0.6); }
   .alternate-button:hover {
@@ -1246,6 +1251,16 @@ p {
             color: #fff; }
           .guide__content__guidenav__list li.active a {
             color: #0095ff !important; }
+  .guide__nav-button {
+    display: none;
+    position: fixed;
+    bottom: 1.5rem;
+    left: 2rem;
+    z-index: 60;
+    background-color: #181d22; }
+    @media only screen and (max-width: 50em) {
+      .guide__nav-button {
+        display: flex; } }
 
 .guide-heading {
   margin-bottom: 1rem;
@@ -1330,43 +1345,16 @@ p {
       line-height: 2.2rem;
       font-weight: 500; }
 
-.mobile-page-nav-button {
-  display: none;
-  justify-content: center;
-  align-items: center;
-  outline: none;
-  height: 6rem;
-  width: 6rem;
-  border: 0px;
-  padding: 0px;
-  transition: all 250ms ease-out;
-  cursor: pointer;
-  position: relative;
-  background-color: #181d22;
-  border-radius: 50%;
-  position: fixed;
-  bottom: 1.5rem;
-  left: 2rem;
-  z-index: 60;
-  border: 1px solid #747474; }
-  @media only screen and (max-width: 50em) {
-    .mobile-page-nav-button {
-      display: flex; } }
-  .mobile-page-nav-button svg {
-    height: 2.4rem;
-    width: 2.4rem;
-    color: #cacaca;
-    fill: #cacaca; }
-
 .mobile-page-nav-menu {
   display: none;
   z-index: 500;
   background-color: #181d22;
   border-right: 1px solid rgba(202, 202, 202, 0.2);
-  padding: 2rem 3rem;
+  padding: 1rem 3rem;
   padding-bottom: 12rem;
   list-style: none;
   height: 100vh;
+  width: 28rem;
   flex-direction: column;
   position: fixed;
   transform: translateX(-100%);
@@ -1399,8 +1387,8 @@ p {
         color: #0095ff !important; }
   .mobile-page-nav-menu .mobile-close-button {
     position: absolute;
-    top: 0.5rem;
-    right: 0.5rem;
+    top: 1rem;
+    right: 1rem;
     z-index: 51; }
     .mobile-page-nav-menu .mobile-close-button svg {
       color: #fff !important;
@@ -2132,11 +2120,20 @@ p {
   justify-content: center;
   align-items: center;
   height: 7rem;
-  margin: 4rem 0;
+  margin: 3rem 0;
   width: 100%;
   background-color: rgba(14, 16, 18, 0.8);
   -webkit-backdrop-filter: blur(22px);
   backdrop-filter: blur(22px); }
+  .nav-main .nav-text-mobile {
+    display: none; }
+  @media only screen and (max-width: 50em) {
+    .nav-main {
+      margin: 1.5rem 0; }
+      .nav-main .nav-text-desktop {
+        display: none; }
+      .nav-main .nav-text-mobile {
+        display: inline; } }
   .nav-main--fixed {
     position: fixed;
     z-index: 100;
@@ -2156,7 +2153,7 @@ p {
     width: 100%;
     display: flex;
     justify-content: space-between;
-    gap: 4rem;
+    gap: 3rem;
     width: 100%;
     padding: 0 6rem; }
     @media only screen and (max-width: 50em) {
@@ -2166,12 +2163,9 @@ p {
       display: flex;
       align-items: center; }
       .nav-main__content__section--links {
-        gap: 4rem;
+        gap: 3rem;
         justify-content: flex-end;
         width: 100%; }
-        @media only screen and (max-width: 50em) {
-          .nav-main__content__section--links {
-            display: none; } }
       .nav-main__content__section .brand-logo-link {
         display: flex;
         align-items: center; }

@@ -9,7 +9,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  z-index: 5;;
+  z-index: 5;
 }
 
 .nav-main {
@@ -17,11 +17,25 @@
   justify-content: center;
   align-items: center;
   height: 7rem;
-  margin: 4rem 0;
+  margin: 3rem 0;
   width: 100%;
   background-color: rgba($color-dark, 0.8);
   -webkit-backdrop-filter: blur(22px);
   backdrop-filter: blur(22px);
+
+  & .nav-text-mobile {
+    display: none;
+  }
+  @media only screen and (max-width: $bp-medium) {
+    margin: 1.5rem 0;
+
+    & .nav-text-desktop {
+      display: none;
+    }
+    & .nav-text-mobile {
+      display: inline;
+    }
+  }
 
   &--fixed {
     position: fixed;
@@ -45,18 +59,15 @@
     width: 100%;
     display: flex;
     justify-content: space-between;
-    gap: 4rem;
+    gap: 3rem;
     @include flexPadding;
     &__section {
       display: flex;
       align-items: center;
       &--links {
-        gap: 4rem;
+        gap: 3rem;
         justify-content: flex-end;
         width: 100%;
-        @media only screen and (max-width: $bp-medium) {
-          display: none;
-        }
       }
 
       & .brand-logo-link {
@@ -81,7 +92,6 @@
     }
   }
 }
-
 
 .mobile-menu {
   background-color: $color-dark;
