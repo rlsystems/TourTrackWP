@@ -499,16 +499,11 @@ p {
 
 .guides-top-grid {
   width: 100%;
-  padding: 0 6rem;
-  width: 100%;
   max-width: 144rem;
   text-align: center;
   column-count: 2;
   gap: 4rem;
   margin-bottom: 12rem; }
-  @media only screen and (max-width: 50em) {
-    .guides-top-grid {
-      padding: 0 2rem; } }
   @media only screen and (max-width: 50em) {
     .guides-top-grid {
       column-count: 1;
