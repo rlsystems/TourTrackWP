@@ -1,0 +1,76 @@
+//Contact Forms
+.modal {
+  position: fixed;
+  background-color: rgba($color-black, 0.5);
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;
+  animation: fadein 0.2s;
+  display: none;
+
+  &--video {
+    background-color: rgba($color-black, 0.45);
+    padding: 0;
+  }
+
+  @media only screen and (max-width: $bp-medium) {
+    padding: 0rem;
+  }
+
+  //MODAL VIDEO
+  &__video {
+    @include flexPadding;
+
+    width: 100%;
+    height: min-content;
+    max-width: $content-max;
+    display: flex;
+    flex-direction: column;
+    color: $color-white;
+    align-items: center;
+
+    &__top {
+      width: 100%;
+      height: 8rem;
+      padding: 0 6rem;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.3rem;
+
+      @media only screen and (max-width: $bp-medium) {
+        padding: 0;
+      }
+
+
+    }
+
+    &__main {
+      width: 90%;
+      @media only screen and (max-width: $bp-medium) {
+        width: 100%;
+      }
+    }
+  }
+}
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background-color: black;
+  & iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}

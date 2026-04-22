@@ -22,15 +22,15 @@ $ksps = get_field('ksps');
             <h2 class="subtext-primary">
                 <?php echo removePtags($sub_title_text); ?>
             </h2>
-            <div class="home-hero__content__copy__cta" style="display: none;">
-                <button class="button demo-modal-button">
-                    Watch 2-Minute Overview
+            <div class="home-hero__content__copy__cta">
+                <button class="button video-play-button">
+                    Watch the 90-Second Tour
                 </button>
             </div>
         </div>
 
         <!-- Image Slider -->
-        <div class="home-hero__content__screen" style="margin-top: 6rem;">
+        <div class="home-hero__content__screen" >
             <div class="home-hero__content__screen__frame glass-frame">
                 <img src="<?php echo $hero_screen_initial['url'] ?>" alt="<?php echo $hero_screen_initial['alt'] ?>">
             </div>
@@ -78,3 +78,26 @@ $ksps = get_field('ksps');
         </div>
     </div>
 </section>
+
+<!-- Video Modal -->
+<div class="modal modal--video stop-video" id="videoModal">
+    <div class="modal__video">
+
+        <!-- Top Section -->
+        <div class="modal__video__top">
+            <span id="videoModalCount"></span>
+            <span id="videoModalTitle"></span>
+            <button class="button video-close-button">
+                Close
+            </button>
+        </div>
+
+        <div class="modal__video__main">
+            <div class="video-container" >
+                <div id="player-container"></div>
+                <!-- YouTube iframe will be inserted here -->
+            </div>
+        </div>
+
+    </div>
+</div>

@@ -1,15 +1,92 @@
-jQuery(document).ready(function ($) {
+// Load YouTube API globally (outside jQuery)
+let apiReady = false;
 
-  // Add click event handler for the "Read More" button
-  $('#pricing-button').on('click', function() {
-    const featuresSection = document.getElementById('section-features');
-    if (featuresSection) {
-      featuresSection.scrollIntoView({ behavior: 'smooth' });
+const tag = document.createElement("script");
+tag.src = "https://www.youtube.com/iframe_api";
+const firstScriptTag = document.getElementsByTagName("script")[0];
+firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+// Global player variable
+let player;
+
+// This function must be global for the YouTube API to call it
+function onYouTubeIframeAPIReady() {
+  apiReady = true;
+}
+
+jQuery(document).ready(function ($) {
+  // hero -----------------------------------------------------------------------------------------------------
+  // YouTube player variable
+  let player;
+
+  // Initialize YouTube API
+  function onYouTubeIframeAPIReady() {
+    // Don't create the player yet - we'll do it when the modal opens
+  }
+
+  const videoModal = document.querySelector("#videoModal");
+  const videoPlayButton = document.querySelector(".video-play-button");
+  const videoCloseButton = document.querySelector(".video-close-button");
+
+  videoPlayButton.addEventListener("click", () => {
+    videoModal.style.display = "flex";
+    body.classList.add("no-scroll");
+
+    const playerContainer = document.getElementById("player-container");
+
+    if (!player && apiReady) {
+      try {
+        player = new YT.Player("player-container", {
+          height: "100%",
+          width: "100%",
+          videoId: "WeJJ_podYV8",
+          playerVars: {
+            autoplay: 1,
+            playsinline: 1,
+            rel: 0,
+            modestbranding: 1,
+          },
+        });
+      } catch (e) {
+        console.error("Error creating YouTube player:", e);
+        // Fallback: Create iframe directly
+        playerContainer.innerHTML = `
+        <iframe 
+          src="https://www.youtube.com/embed/WeJJ_podYV8?autoplay=1&playsinline=1&rel=0&modestbranding=1" 
+          title="YouTube video player" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      `;
+      }
+    } else if (player && player.playVideo) {
+      player.playVideo();
     }
   });
 
+  videoCloseButton.addEventListener("click", () => {
+    closeModals();
+  });
 
+  const allModals = [...document.querySelectorAll(".modal")];
+  window.onclick = function (event) {
+    allModals.forEach((modal) => {
+      if (event.target == modal) {
+        closeModals();
+      }
+    });
+  };
 
+  function closeModals() {
+    allModals.forEach((modal) => {
+      modal.style.display = "none";
+    });
+    body.classList.remove("no-scroll");
+    if (player) {
+      player.stopVideo();
+    }
+  }
 
   // components -----------------------------------------------------------------------------------------------
   var componentsSwiper = new Swiper("#components-gallery-slider", {
