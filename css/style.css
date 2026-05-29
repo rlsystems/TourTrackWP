@@ -1804,8 +1804,12 @@ p {
       gap: 2rem;
       width: 100%; }
       .feature-grid__content__main--pricing-grid {
-        grid-template-columns: 1fr 1fr;
-        max-width: 90rem; }
+        grid-template-columns: 1fr 1fr 1fr; }
+        @media only screen and (max-width: 75em) {
+          .feature-grid__content__main--pricing-grid {
+            grid-template-columns: 1fr !important; } }
+        .feature-grid__content__main--pricing-grid .feature-card {
+          height: min-content; }
       .feature-grid__content__main--contact-grid {
         grid-template-columns: 1fr 1fr;
         margin-bottom: 12rem; }

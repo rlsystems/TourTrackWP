@@ -40,8 +40,15 @@
       width: 100%;
 
       &--pricing-grid {
-        grid-template-columns: 1fr 1fr;
-        max-width: 90rem;
+        grid-template-columns: 1fr 1fr 1fr;
+        @media only screen and (max-width: $bp-xlarge) {
+          grid-template-columns: 1fr !important;
+        }
+
+        & .feature-card {
+          height: min-content;
+        }
+
       }
 
       &--contact-grid {
@@ -63,8 +70,6 @@
         margin-bottom: 12rem;
         gap: 8rem;
       }
-
-      
 
       @media only screen and (max-width: $bp-large) {
         grid-template-columns: 1fr 1fr;
