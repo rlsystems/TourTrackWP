@@ -1,0 +1,130 @@
+.page-demo {
+  background-color: $color-white;
+  color: black;
+  font-size: 2rem;
+
+  & h2 {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.demo-hero {
+  @include flexBlock;
+  position: relative;
+  overflow: hidden;
+  height: 60rem;
+  &__bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    & img {
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &::after {
+      content: "";
+      background-image: linear-gradient(to top, rgba($color-black, 0.8), transparent 70%);
+      position: absolute;
+      z-index: 2;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__content {
+    z-index: 3;
+    @include flexPadding;
+    max-width: $content-max;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10rem;
+    gap: 8rem;
+
+    &__copy {
+      color: $color-white;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+    }
+
+    &__widget {
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+
+.demo-main {
+  @include flexBlock;
+  position: relative;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+
+  &__content {
+    @include flexPadding;
+
+    max-width: $content-max;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__widget {
+      width: 100%;
+    }
+  }
+}
+
+.demo-recap {
+  @include flexBlock;
+  position: relative;
+  background-color: $color-white;
+  background-image: $gradient-primary-dark;
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+  &__content {
+    @include flexPadding;
+    max-width: $content-max;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+
+    &__cta {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    &__copy {
+      width: 100%;
+      color: $color-white;
+
+      p {
+        font-size: 2rem;
+        font-weight: 700;
+        text-align: center;
+      }
+    }
+  }
+}
+
+// widget modifications
+.tour-track__search {
+  border-color: $color-grey;
+}

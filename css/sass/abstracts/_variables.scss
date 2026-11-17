@@ -8,6 +8,8 @@ $content-max-small: 100rem;
 // COLOR VARIABLES 
 
 $color-primary: #0095ff;
+$color-primary-dark: #0082df;
+
 $color-primary-light: #44b1ff;
 $color-primary-light-gradient: #5ed9ff;
 
@@ -44,6 +46,8 @@ $color-error: #ff5c5c;
 
 //Gradients
 $gradient-primary: linear-gradient(90deg, $color-primary 0%, #19ffcd 100%);
+$gradient-primary-dark: linear-gradient(90deg, $color-primary 0%, #00dfae 100%);
+
 $gradient-primary-light: linear-gradient(90deg, lighten($color-primary, 50%) 0%, lighten(#19ffcd, 15%) 100%);
 
 $gradient-secondary: linear-gradient(45deg, $color-primary, $color-primary-light-gradient);
@@ -79,17 +83,12 @@ $inner-border-light: inset 0px 0px 0px 1px $color-grey;
 $font-primary: "Metropolis", sans-serif;
 $font-secondary: 'Roboto Slab', serif;   
 
-
-//shadows
+// shadows
 $shadow-dark: 0 2rem 6rem rgba(0, 0, 0, 0.4);
 $shadow-medium: 0 2rem 6rem rgba(0, 0, 0, 0.2);
-
 $shadow-light: 0 2rem 5rem rgba(0, 0, 0, 0.13);
 
-
-
-
-//RESPONSIVE BREAKPOINTS (use em unit)
+// RESPONSIVE BREAKPOINTS (use em unit)
 $bp-xxlarge: 90em; // 1440px
 $bp-xlarge: 75em; // 1200px 
 $bp-large: 62.5em; // 1000px

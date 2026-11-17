@@ -33,6 +33,14 @@
       grid-template-columns: 1fr 1fr;
       @media only screen and (max-width: $bp-medium) {
         grid-template-columns: 1fr;
+        & .bento__col__image-area__accent-image {
+          display: none;
+        }
+      }
+      @media only screen and (max-width: $bp-small) {
+        & .bento__col__image-area__accent-image {
+          display: block;
+        }
       }
     }
 

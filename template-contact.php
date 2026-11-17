@@ -55,7 +55,7 @@ $info_list = get_field('info_list');
                         </ul>
                     </div>
                     <div class="split-feature__snippet">
-                        <div class="title-tertiary">Joining Leading Small-Ship Operators Worldwide</div>
+                        <div class="title-tertiary">Join Leading Small-Ship Operators Worldwide</div>
                         <div>
                             Try TourTrack free for 60 days. No credit card required. If you decide to continue, you can choose between our monthly or annual plans. Cancel anytime.
                         </div>

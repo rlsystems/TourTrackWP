@@ -6,12 +6,9 @@
     @include flexPadding;
     max-width: $content-max;
     display: flex;
-    flex-direction: column;
-    
+    flex-direction: column; 
     justify-content: center;
     align-items: center;
-
-
 
     &__copy {
       display: flex;
