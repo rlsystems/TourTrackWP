@@ -2,6 +2,7 @@
 $documentation_link = get_field('documentation_link', 'options');
 $logo_white = get_field('logo_white', 'options');
 $contact_page_link = get_field('contact_page_link', 'options');
+$demo_page_link = get_field('demo_page_link', 'options');
 
 ?>
 
@@ -18,11 +19,12 @@ $contact_page_link = get_field('contact_page_link', 'options');
                 </a>
             </div>
             <div class="nav-main__content__section nav-main__content__section--links">
+                <a href="<?php echo $demo_page_link; ?>"> <span class="nav-text-desktop">Live Demo</span><span class="nav-text-mobile">Demo</span></a>
                 <a href="<?php echo $documentation_link; ?>"> <span class="nav-text-desktop">Documentation</span><span class="nav-text-mobile">Docs</span></a>
             </div>
             <div class="nav-main__content__section">
                 <a class="button button--outline" href="<?php echo $contact_page_link; ?>">
-                    <span class="nav-text-desktop">Request Demo</span><span class="nav-text-mobile">Demo</span>
+                    <span class="nav-text-desktop">Contact</span><span class="nav-text-mobile">Contact</span>
                 </a>
             </div>
         </div>
@@ -37,11 +39,12 @@ $contact_page_link = get_field('contact_page_link', 'options');
                 </a>
             </div>
             <div class="nav-main__content__section nav-main__content__section--links">
+                <a href="<?php echo $demo_page_link; ?>"> <span class="nav-text-desktop">Live Demo</span><span class="nav-text-mobile">Demo</span></a>
                 <a href="<?php echo $documentation_link; ?>"> <span class="nav-text-desktop">Documentation</span><span class="nav-text-mobile">Docs</span></a>
             </div>
             <div class="nav-main__content__section">
                 <a class="button button--outline" href="<?php echo $contact_page_link; ?>">
-                    <span class="nav-text-desktop">Request Demo</span><span class="nav-text-mobile">Demo</span>
+                    <span class="nav-text-desktop">Contact</span><span class="nav-text-mobile">Contact</span>
                 </a>
             </div>
         </div>
