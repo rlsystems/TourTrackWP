@@ -353,7 +353,7 @@ p {
   .button:hover {
     background-color: #44b1ff; }
   .button:link, .button:visited {
-    color: currentColor;
+    color: #fff;
     box-sizing: border-box; }
   .button--inverse {
     background-color: #fff;
@@ -1971,6 +1971,16 @@ p {
   align-items: center;
   position: relative;
   width: 100%; }
+  .feature-alternating--demo-landing {
+    margin-bottom: 18rem; }
+    .feature-alternating--demo-landing .feature-alternating__content__top {
+      border-top: none !important;
+      display: flex;
+      justify-content: center; }
+    .feature-alternating--demo-landing .feature-alternating__content__top__title-group {
+      text-align: center; }
+    .feature-alternating--demo-landing .alternating-item__image-area {
+      order: -1; }
   .feature-alternating__content {
     width: 100%;
     padding: 0 6rem;
@@ -2050,8 +2060,10 @@ p {
           width: 2.2rem;
           height: 2.2rem; }
     .alternating-item__content__cta {
+      padding-top: 1.5rem;
       display: flex;
-      align-items: center; }
+      align-items: center;
+      gap: 1rem; }
   .alternating-item__image-area {
     width: 100%;
     display: flex;
@@ -2353,7 +2365,7 @@ p {
     width: 100%;
     display: flex;
     justify-content: space-between;
-    gap: 3rem;
+    gap: 2rem;
     width: 100%;
     padding: 0 6rem; }
     @media only screen and (max-width: 50em) {
@@ -2363,7 +2375,7 @@ p {
       display: flex;
       align-items: center; }
       .nav-main__content__section--links {
-        gap: 3rem;
+        gap: 2rem;
         justify-content: flex-end;
         width: 100%; }
       .nav-main__content__section .brand-logo-link {

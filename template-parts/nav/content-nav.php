@@ -19,7 +19,7 @@ $demo_page_link = get_field('demo_page_link', 'options');
                 </a>
             </div>
             <div class="nav-main__content__section nav-main__content__section--links">
-                <a href="<?php echo $demo_page_link; ?>"> <span class="nav-text-desktop">Live Demo</span><span class="nav-text-mobile">Demo</span></a>
+                <a href="<?php echo $demo_page_link; ?>"> <span class="nav-text-desktop">Demos</span><span class="nav-text-mobile">Demo</span></a>
                 <a href="<?php echo $documentation_link; ?>"> <span class="nav-text-desktop">Documentation</span><span class="nav-text-mobile">Docs</span></a>
             </div>
             <div class="nav-main__content__section">
@@ -39,7 +39,7 @@ $demo_page_link = get_field('demo_page_link', 'options');
                 </a>
             </div>
             <div class="nav-main__content__section nav-main__content__section--links">
-                <a href="<?php echo $demo_page_link; ?>"> <span class="nav-text-desktop">Live Demo</span><span class="nav-text-mobile">Demo</span></a>
+                <a href="<?php echo $demo_page_link; ?>"> <span class="nav-text-desktop">Demo</span><span class="nav-text-mobile">Demo</span></a>
                 <a href="<?php echo $documentation_link; ?>"> <span class="nav-text-desktop">Documentation</span><span class="nav-text-mobile">Docs</span></a>
             </div>
             <div class="nav-main__content__section">

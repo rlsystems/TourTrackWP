@@ -3,7 +3,6 @@ $account_page_link = get_field('account_page_link', 'options');
 $contact_page_link = get_field('contact_page_link', 'options');
 $documentation_link = get_field('documentation_link', 'options');
 $demo_page_link = get_field('demo_page_link', 'options');
-$demo_search_bar_page_link = get_field('demo_search_bar_page_link', 'options');
 
 $privacy_link = get_field('privacy_link', 'options');
 $terms_link = get_field('terms_link', 'options');
@@ -34,10 +33,7 @@ $footer_caption = get_field('footer_caption', 'options');
                     </div>
                     <ul>
                         <li>
-                            <a href="<?php echo $demo_page_link ?>">Search Page Demo</a>
-                        </li>
-                        <li>
-                            <a href="<?php echo $demo_search_bar_page_link ?>">Search Bar Demo</a>
+                            <a href="<?php echo $demo_page_link ?>">Demos</a>
                         </li>
                         <li>
                             <a href="<?php echo $documentation_link ?>">Documentation</a>

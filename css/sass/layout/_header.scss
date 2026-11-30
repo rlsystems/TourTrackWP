@@ -60,13 +60,13 @@
     width: 100%;
     display: flex;
     justify-content: space-between;
-    gap: 3rem;
+    gap: 2rem;
     @include flexPadding;
     &__section {
       display: flex;
       align-items: center;
       &--links {
-        gap: 3rem;
+        gap: 2rem;
         justify-content: flex-end;
         width: 100%;
       }

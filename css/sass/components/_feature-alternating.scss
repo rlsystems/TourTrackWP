@@ -1,6 +1,24 @@
 .feature-alternating {
   @include flexBlock;
 
+  &--demo-landing {
+    margin-bottom: 18rem;
+
+    & .feature-alternating__content__top {
+      border-top: none !important;
+      display: flex;
+      justify-content: center;
+    }
+
+    & .feature-alternating__content__top__title-group {
+      text-align: center;
+    }
+
+    & .alternating-item__image-area {
+      order: -1;
+    }
+  }
+
   &__content {
     @include flexPadding;
     max-width: $content-max;
@@ -96,8 +114,10 @@
     }
 
     &__cta {
+      padding-top: 1.5rem;
       display: flex;
       align-items: center;
+      gap: 1rem;
     }
   }
 
