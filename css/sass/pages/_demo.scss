@@ -12,7 +12,7 @@
   @include flexBlock;
   position: relative;
   overflow: hidden;
-  height: 60rem;
+  min-height: 60rem;
   &__bg {
     position: absolute;
     width: 100%;
@@ -47,8 +47,9 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding-top: 10rem;
-    gap: 8rem;
+    margin-top: 14rem;
+    margin-bottom: 6rem;
+    gap: 6rem;
 
     &__copy {
       color: $color-white;
@@ -58,6 +59,18 @@
       justify-content: center;
       text-align: center;
       align-items: center;
+
+      & h1 {
+        font-size: 4rem;
+        line-height: 5rem;
+        font-weight: 700;
+      }
+
+      & h3 {
+        font-size: 2rem;
+        line-height: 3rem;
+        font-weight: 500;
+      }
     }
 
     &__widget {
